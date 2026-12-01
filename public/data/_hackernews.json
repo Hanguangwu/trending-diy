@@ -1,245 +1,245 @@
 {
-  "updatedAt": "2026-11-30T14:48:36.600Z",
+  "updatedAt": "2026-12-01T22:09:25.702Z",
   "stories": [
     {
       "rank": 1,
-      "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
-      "url": "https://weights-as-code.pages.dev/",
-      "score": 163,
-      "comments": 34,
-      "author": "umjunsik132"
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "score": 611,
+      "comments": 269,
+      "author": "mtw14"
     },
     {
       "rank": 2,
-      "title": "Roc version 0.1.0, eight years in the making",
-      "url": "https://rtfeldman.com/roc-0.1.0",
-      "score": 137,
-      "comments": 20,
-      "author": "DrDeadCrash"
+      "title": "Advent of Code 2026",
+      "url": "https://adventofcode.com/",
+      "score": 231,
+      "comments": 465,
+      "author": "saisundar"
     },
     {
       "rank": 3,
-      "title": "AlexNot is a pure-symbolic ARC-AGI-1/2 solver",
-      "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
-      "score": 54,
-      "comments": 10,
-      "author": "Eamarvac"
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "score": 315,
+      "comments": 76,
+      "author": "burntsushi"
     },
     {
       "rank": 4,
-      "title": "People report Claude sabotages any ML-related projects/tasks",
-      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
-      "score": 400,
-      "comments": 136,
-      "author": "nvmdbljstm"
+      "title": "ATProto's private data protocol is now in beta",
+      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+      "score": 125,
+      "comments": 47,
+      "author": "pfraze"
     },
     {
       "rank": 5,
-      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-      "url": "https://github.com/QuixiAI/nvdriver",
-      "score": 188,
-      "comments": 154,
-      "author": "rreyes1979"
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "score": 283,
+      "comments": 121,
+      "author": "danvdb"
     },
     {
       "rank": 6,
-      "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
-      "url": "https://news.ycombinator.com/item?id=50697631",
-      "score": 542,
-      "comments": 175,
-      "author": "spichakovda"
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "score": 137,
+      "comments": 30,
+      "author": "carlesonielfa"
     },
     {
       "rank": 7,
-      "title": "Open-source, GPU-first EM simulation and automated meshing for KiCad",
-      "url": "https://github.com/0xSufi/fieldforge",
-      "score": 26,
-      "comments": 3,
-      "author": "binyu"
+      "title": "Cryptopocalypse",
+      "url": "https://www.argmin.net/p/cryptopocalypse",
+      "score": 384,
+      "comments": 225,
+      "author": "_delirium"
     },
     {
       "rank": 8,
-      "title": "Zen of Palm (2003) [pdf]",
-      "url": "https://aresluna.org/ui-style-guides/Palm%20OS/Zen%20of%20Palm%20(2003).pdf",
-      "score": 39,
-      "comments": 4,
-      "author": "firloop"
+      "title": "TCP/IP over the air with LinHT",
+      "url": "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/",
+      "score": 82,
+      "comments": 14,
+      "author": "otto-mate"
     },
     {
       "rank": 9,
-      "title": "Sudoku's Hidden Rule",
-      "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
-      "score": 348,
-      "comments": 162,
-      "author": "multifasciatus"
+      "title": "GTA 6 and the Weaponization of Copyright",
+      "url": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
+      "score": 78,
+      "comments": 57,
+      "author": "Mubelotix"
     },
     {
       "rank": 10,
-      "title": "Ready Soldier One: Video Game Incentives and Law of Armed Conflict Compliance",
-      "url": "https://lieber.westpoint.edu/ready-soldier-one-video-game-incentives-law-armed-conflict-compliance/",
-      "score": 10,
-      "comments": 1,
-      "author": "mofosyne"
+      "title": "Micromorts – visualizing your chances of dying doing everyday activities",
+      "url": "https://hugo0.com/micromorts",
+      "score": 263,
+      "comments": 142,
+      "author": "montenegrohugo"
     },
     {
       "rank": 11,
-      "title": "The state of Rust allocators in 2026: stabilised",
-      "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
-      "score": 157,
-      "comments": 60,
-      "author": "fanf2"
+      "title": "Unnatural Maths",
+      "url": "https://www.lrb.co.uk/blog/2026/december/unnatural-maths",
+      "score": 12,
+      "comments": 1,
+      "author": "themgt"
     },
     {
       "rank": 12,
-      "title": "Post-quantum encryption adoption",
-      "url": "https://radar.cloudflare.com/post-quantum",
-      "score": 360,
-      "comments": 186,
-      "author": "mfiguiere"
+      "title": "How Neo4j built a graph database in 20 years and 10 weeks",
+      "url": "https://gdb-engines.com/blog/how-neo4j-built-a-graph-database/",
+      "score": 68,
+      "comments": 18,
+      "author": "cjlm"
     },
     {
       "rank": 13,
-      "title": "Claude and I found a dwarf planet candidate",
-      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-      "score": 437,
-      "comments": 164,
-      "author": "nhatcher"
+      "title": "We detail the cost of a story, and how it's gone since we removed the paywall",
+      "url": "https://www.sltrib.com/annual-report-2026/",
+      "score": 10,
+      "comments": 2,
+      "author": "danso"
     },
     {
       "rank": 14,
-      "title": "Universal 3D nanoscale assembly with DNA polycubes",
-      "url": "https://www.science.org/doi/10.1126/scirobotics.aeh7974",
-      "score": 33,
-      "comments": 5,
-      "author": "OneManHorde"
+      "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
+      "url": "https://spectrum.ieee.org/sram-memory-z2ram",
+      "score": 24,
+      "comments": 4,
+      "author": "hasheddan"
     },
     {
       "rank": 15,
-      "title": "Show HN: gh-stats – one self-hostable SVG card for a GitHub profile README",
-      "url": "https://gh-stats.com/",
-      "score": 18,
-      "comments": 6,
-      "author": "s_manor"
+      "title": "Bacteria Linked to Inflammatory Bowel Disease Identified with Help from Gamers",
+      "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+      "score": 16,
+      "comments": 1,
+      "author": "gmays"
     },
     {
       "rank": 16,
-      "title": "If you want failover to work well, use it often",
-      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
-      "score": 478,
-      "comments": 132,
-      "author": "madflojo"
+      "title": "Michael Caine has died",
+      "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+      "score": 352,
+      "comments": 143,
+      "author": "toomuchtodo"
     },
     {
       "rank": 17,
-      "title": "Self-hosted software development factory",
-      "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
-      "score": 256,
-      "comments": 122,
-      "author": "ingve"
+      "title": "Amazon S3 now supports reading parts of multipart uploads in progress",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/",
+      "score": 71,
+      "comments": 13,
+      "author": "dabinat"
     },
     {
       "rank": 18,
-      "title": "Letter to a Junior Technical Writer",
-      "url": "https://passo.uno/letter-to-a-junior-tech-writer/",
-      "score": 9,
-      "comments": 2,
-      "author": "eigenBasis"
+      "title": "The invention of the supermarket",
+      "url": "https://www.worksinprogress.news/p/the-invention-of-the-supermarket",
+      "score": 37,
+      "comments": 8,
+      "author": "crescit_eundo"
     },
     {
       "rank": 19,
-      "title": "Show HN: Symphony – sandboxed coding agents you manage like tickets",
-      "url": "https://symphony.stavros.io",
-      "score": 8,
-      "comments": 1,
-      "author": "stavros"
+      "title": "Goals don't work. Rely on your values",
+      "url": "https://adam.ci/train/goals-do-not-work/",
+      "score": 366,
+      "comments": 147,
+      "author": "adamci"
     },
     {
       "rank": 20,
-      "title": "Cloth Simulation with XBPD",
-      "url": "https://ricar.do/2026/11/26/cloth-sim.html",
-      "score": 32,
-      "comments": 8,
-      "author": "ricardobeat"
-    },
-    {
-      "rank": 21,
-      "title": "Emulator for Symbolics XL-1200 Lisp machine",
-      "url": "https://unya.github.io/xl1200-emu/",
-      "score": 69,
-      "comments": 8,
-      "author": "p_l"
-    },
-    {
-      "rank": 22,
-      "title": "Valve's Proton 11.0-3 Brings 15 More Games to Linux",
-      "url": "https://www.linuxjournal.com/content/valves-proton-110-3-brings-15-more-games-linux-better-vr-controller-and-graphics-support",
-      "score": 51,
-      "comments": 19,
-      "author": "tadelstein"
-    },
-    {
-      "rank": 23,
-      "title": "Nearly 2B credentials exposed in a publicly accessible database",
-      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
-      "score": 280,
-      "comments": 152,
-      "author": "basilgohar"
-    },
-    {
-      "rank": 24,
-      "title": "Cyanobacterium can adapt to simulated Martian conditions",
-      "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
-      "score": 125,
-      "comments": 42,
-      "author": "hackthemack"
-    },
-    {
-      "rank": 25,
-      "title": "Banned from Google?",
-      "url": "https://bannedfromgoogle.com/",
-      "score": 764,
-      "comments": 347,
-      "author": "ondas"
-    },
-    {
-      "rank": 26,
-      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-      "url": "https://arxiv.org/abs/2611.27425",
-      "score": 244,
-      "comments": 75,
-      "author": "hvp1621"
-    },
-    {
-      "rank": 27,
-      "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
-      "url": "https://health.clevelandclinic.org/ozempic-babies",
-      "score": 344,
-      "comments": 302,
-      "author": "illidan1000"
-    },
-    {
-      "rank": 28,
-      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-      "score": 549,
-      "comments": 466,
-      "author": "bifftastic"
-    },
-    {
-      "rank": 29,
-      "title": "So, how fast is numerical computation in Lean?",
-      "url": "https://robertboy18.github.io/TorchLean-Verified-Examples/week-09-floatlib-benchmarks/",
-      "score": 46,
-      "comments": 3,
+      "title": "Denotational Results in Compiler Correctness and Comparisons with Operational",
+      "url": "https://arxiv.org/abs/2611.31724",
+      "score": 5,
+      "comments": 0,
       "author": "matt_d"
     },
     {
+      "rank": 21,
+      "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+      "url": "https://caveman.so/news/introducing-caveling-2-mini",
+      "score": 4,
+      "comments": 0,
+      "author": "cobychapple"
+    },
+    {
+      "rank": 22,
+      "title": "Baggins End",
+      "url": "https://www.bagginsend.net/",
+      "score": 81,
+      "comments": 39,
+      "author": "tosh"
+    },
+    {
+      "rank": 23,
+      "title": "Cause of FAA systems failure that grounded flights identified, L3Harris says",
+      "url": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
+      "score": 174,
+      "comments": 158,
+      "author": "firesteelrain"
+    },
+    {
+      "rank": 24,
+      "title": "Roald Dahl's contribution to neurosurgery: the Wade-Dahl-Till shunt",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3029661/",
+      "score": 140,
+      "comments": 36,
+      "author": "thunderbong"
+    },
+    {
+      "rank": 25,
+      "title": "Coalescing small writes on object storage",
+      "url": "https://s2.dev/blog/segment-packing",
+      "score": 8,
+      "comments": 0,
+      "author": "infiniteregrets"
+    },
+    {
+      "rank": 26,
+      "title": "Neural Amp Modeler (Nam) Architecture 2 (A2)",
+      "url": "https://www.tone3000.com/blog/introducing-neural-amp-modeler-nam-architecture-2-a2",
+      "score": 28,
+      "comments": 9,
+      "author": "dsego"
+    },
+    {
+      "rank": 27,
+      "title": "Show HN: A GUI for polishing the text your coding agent writes",
+      "url": "https://draftmux.raine.dev/",
+      "score": 190,
+      "comments": 89,
+      "author": "rane"
+    },
+    {
+      "rank": 28,
+      "title": "C++ needs to catch up",
+      "url": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
+      "score": 282,
+      "comments": 301,
+      "author": "simonask"
+    },
+    {
+      "rank": 29,
+      "title": "Backblaze sending the names of files on B2 to an ad tracker again",
+      "url": "https://bsky.app/profile/simon.overgrown.garden/post/3n2wkmsxzik2b",
+      "score": 217,
+      "comments": 41,
+      "author": "CTOSian"
+    },
+    {
       "rank": 30,
-      "title": "Historic Great Lakes Bulker Departs for Boneyard",
-      "url": "https://maritime-executive.com/article/historic-great-lakes-bulker-set-to-depart-for-boneyard",
-      "score": 42,
-      "comments": 16,
-      "author": "hermitdev"
+      "title": "Jovial J73 Compiler",
+      "url": "https://github.com/Zaneham/jovial-compiler",
+      "score": 6,
+      "comments": 0,
+      "author": "Bluestein"
     }
   ]
 }

@@ -1,245 +1,245 @@
 {
-  "updatedAt": "2026-12-01T22:09:25.702Z",
+  "updatedAt": "2026-12-03T03:22:25.411Z",
   "stories": [
     {
       "rank": 1,
-      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-      "url": "https://www.aboutamazon.com/amazon-ergo",
-      "score": 611,
-      "comments": 269,
-      "author": "mtw14"
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "score": 1714,
+      "comments": 889,
+      "author": "intunderflow"
     },
     {
       "rank": 2,
-      "title": "Advent of Code 2026",
-      "url": "https://adventofcode.com/",
-      "score": 231,
-      "comments": 465,
-      "author": "saisundar"
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "score": 523,
+      "comments": 129,
+      "author": "cpach"
     },
     {
       "rank": 3,
-      "title": "Ty 1.0: Fast Python type checker and language server",
-      "url": "https://astral.sh/blog/ty-1.0",
-      "score": 315,
-      "comments": 76,
-      "author": "burntsushi"
+      "title": "What to Make of the NSA Advisory",
+      "url": "https://words.filippo.io/nsa-advisory/",
+      "score": 617,
+      "comments": 187,
+      "author": "jvdheyden"
     },
     {
       "rank": 4,
-      "title": "ATProto's private data protocol is now in beta",
-      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
-      "score": 125,
-      "comments": 47,
-      "author": "pfraze"
+      "title": "The end of freelance web development",
+      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+      "score": 388,
+      "comments": 358,
+      "author": "vishnugupta"
     },
     {
       "rank": 5,
-      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-      "score": 283,
-      "comments": 121,
-      "author": "danvdb"
+      "title": "The E-ink Computing Challenge",
+      "url": "https://riddle.press/the-e-ink-computing-challenge/",
+      "score": 44,
+      "comments": 10,
+      "author": "wilabroard"
     },
     {
       "rank": 6,
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
-      "score": 137,
-      "comments": 30,
-      "author": "carlesonielfa"
+      "title": "Nvidia partners with SpaceX to launch datacenters into space",
+      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "score": 344,
+      "comments": 1018,
+      "author": "jonbaer"
     },
     {
       "rank": 7,
-      "title": "Cryptopocalypse",
-      "url": "https://www.argmin.net/p/cryptopocalypse",
-      "score": 384,
-      "comments": 225,
-      "author": "_delirium"
+      "title": "The Michigan Left is a clever highway fix for cutting left-turn crashes",
+      "url": "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/",
+      "score": 163,
+      "comments": 206,
+      "author": "NaOH"
     },
     {
       "rank": 8,
-      "title": "TCP/IP over the air with LinHT",
-      "url": "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/",
-      "score": 82,
-      "comments": 14,
-      "author": "otto-mate"
+      "title": "After a year of tinkering, my factory is finally running smoothly",
+      "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
+      "score": 103,
+      "comments": 173,
+      "author": "flimp"
     },
     {
       "rank": 9,
-      "title": "GTA 6 and the Weaponization of Copyright",
-      "url": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
-      "score": 78,
-      "comments": 57,
-      "author": "Mubelotix"
+      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+      "url": "https://8e9f.github.io/amber_eye/",
+      "score": 194,
+      "comments": 91,
+      "author": "gcmeplz"
     },
     {
       "rank": 10,
-      "title": "Micromorts – visualizing your chances of dying doing everyday activities",
-      "url": "https://hugo0.com/micromorts",
-      "score": 263,
-      "comments": 142,
-      "author": "montenegrohugo"
+      "title": "Zig gets improved float parser/formatter",
+      "url": "https://codeberg.org/ziglang/zig/pulls/37793",
+      "score": 182,
+      "comments": 46,
+      "author": "Retro_Dev"
     },
     {
       "rank": 11,
-      "title": "Unnatural Maths",
-      "url": "https://www.lrb.co.uk/blog/2026/december/unnatural-maths",
-      "score": 12,
-      "comments": 1,
-      "author": "themgt"
+      "title": "Laravel Go",
+      "url": "https://github.com/laravel/go",
+      "score": 168,
+      "comments": 132,
+      "author": "adrianthedev"
     },
     {
       "rank": 12,
-      "title": "How Neo4j built a graph database in 20 years and 10 weeks",
-      "url": "https://gdb-engines.com/blog/how-neo4j-built-a-graph-database/",
-      "score": 68,
-      "comments": 18,
-      "author": "cjlm"
+      "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
+      "url": "https://guitarist.tools",
+      "score": 88,
+      "comments": 33,
+      "author": "mgechev"
     },
     {
       "rank": 13,
-      "title": "We detail the cost of a story, and how it's gone since we removed the paywall",
-      "url": "https://www.sltrib.com/annual-report-2026/",
-      "score": 10,
-      "comments": 2,
-      "author": "danso"
+      "title": "Ask HN: Who is hiring? (December 2026)",
+      "url": "https://news.ycombinator.com/item?id=50716606",
+      "score": 177,
+      "comments": 211,
+      "author": "whoishiring"
     },
     {
       "rank": 14,
-      "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
-      "url": "https://spectrum.ieee.org/sram-memory-z2ram",
-      "score": 24,
-      "comments": 4,
-      "author": "hasheddan"
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "score": 582,
+      "comments": 379,
+      "author": "jekude"
     },
     {
       "rank": 15,
-      "title": "Bacteria Linked to Inflammatory Bowel Disease Identified with Help from Gamers",
-      "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
-      "score": 16,
-      "comments": 1,
-      "author": "gmays"
+      "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+      "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
+      "score": 159,
+      "comments": 158,
+      "author": "cf100clunk"
     },
     {
       "rank": 16,
-      "title": "Michael Caine has died",
-      "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
-      "score": 352,
-      "comments": 143,
-      "author": "toomuchtodo"
+      "title": "Meta Announces IRL App",
+      "url": "https://irl.meta.com/",
+      "score": 108,
+      "comments": 117,
+      "author": "brianhama"
     },
     {
       "rank": 17,
-      "title": "Amazon S3 now supports reading parts of multipart uploads in progress",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/",
-      "score": 71,
-      "comments": 13,
-      "author": "dabinat"
+      "title": "Kagi Us-East4 Outage",
+      "url": "https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95",
+      "score": 97,
+      "comments": 26,
+      "author": "natebc"
     },
     {
       "rank": 18,
-      "title": "The invention of the supermarket",
-      "url": "https://www.worksinprogress.news/p/the-invention-of-the-supermarket",
-      "score": 37,
-      "comments": 8,
-      "author": "crescit_eundo"
+      "title": "Subminute CI",
+      "url": "https://engineering.moab.com/posts/subminute-ci/",
+      "score": 138,
+      "comments": 53,
+      "author": "tamentis"
     },
     {
       "rank": 19,
-      "title": "Goals don't work. Rely on your values",
-      "url": "https://adam.ci/train/goals-do-not-work/",
-      "score": 366,
-      "comments": 147,
-      "author": "adamci"
+      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+      "score": 208,
+      "comments": 217,
+      "author": "ivorius"
     },
     {
       "rank": 20,
-      "title": "Denotational Results in Compiler Correctness and Comparisons with Operational",
-      "url": "https://arxiv.org/abs/2611.31724",
-      "score": 5,
-      "comments": 0,
-      "author": "matt_d"
+      "title": "Ask HN: Who wants to be hired? (December 2026)",
+      "url": "https://news.ycombinator.com/item?id=50716605",
+      "score": 92,
+      "comments": 463,
+      "author": "whoishiring"
     },
     {
       "rank": 21,
-      "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
-      "url": "https://caveman.so/news/introducing-caveling-2-mini",
-      "score": 4,
-      "comments": 0,
-      "author": "cobychapple"
+      "title": "Truss: A programming language optimized for agent-written software",
+      "url": "https://github.com/finiteloop/truss",
+      "score": 104,
+      "comments": 76,
+      "author": "sram1337"
     },
     {
       "rank": 22,
-      "title": "Baggins End",
-      "url": "https://www.bagginsend.net/",
-      "score": 81,
-      "comments": 39,
-      "author": "tosh"
+      "title": "Show HN: Pryzmera – Fast PDF viewer fully rendering on the GPU",
+      "url": "https://pryzmera.com/",
+      "score": 123,
+      "comments": 53,
+      "author": "RedMindZ"
     },
     {
       "rank": 23,
-      "title": "Cause of FAA systems failure that grounded flights identified, L3Harris says",
-      "url": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
-      "score": 174,
-      "comments": 158,
-      "author": "firesteelrain"
+      "title": "JOP – Java Optimized Processor",
+      "url": "https://www.jopdesign.com/",
+      "score": 25,
+      "comments": 9,
+      "author": "gjvc"
     },
     {
       "rank": 24,
-      "title": "Roald Dahl's contribution to neurosurgery: the Wade-Dahl-Till shunt",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3029661/",
-      "score": 140,
-      "comments": 36,
-      "author": "thunderbong"
+      "title": "AI adoption is an org design problem",
+      "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+      "score": 133,
+      "comments": 108,
+      "author": "kevinmannix"
     },
     {
       "rank": 25,
-      "title": "Coalescing small writes on object storage",
-      "url": "https://s2.dev/blog/segment-packing",
-      "score": 8,
-      "comments": 0,
-      "author": "infiniteregrets"
+      "title": "OpenSSH Post-Quantum Cryptography",
+      "url": "https://www.openssh.org/pq.html",
+      "score": 196,
+      "comments": 21,
+      "author": "pmontra"
     },
     {
       "rank": 26,
-      "title": "Neural Amp Modeler (Nam) Architecture 2 (A2)",
-      "url": "https://www.tone3000.com/blog/introducing-neural-amp-modeler-nam-architecture-2-a2",
-      "score": 28,
-      "comments": 9,
-      "author": "dsego"
+      "title": "Open Source Theater: How to Fake a Multinational on a Hobby Budget",
+      "url": "https://jcoffey.dev/articles/open-source-theater/",
+      "score": 5,
+      "comments": 0,
+      "author": "wolfi1"
     },
     {
       "rank": 27,
-      "title": "Show HN: A GUI for polishing the text your coding agent writes",
-      "url": "https://draftmux.raine.dev/",
-      "score": 190,
-      "comments": 89,
-      "author": "rane"
+      "title": "Finding faster quantum algorithms with agents and formal verification",
+      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "score": 108,
+      "comments": 20,
+      "author": "rbanffy"
     },
     {
       "rank": 28,
-      "title": "C++ needs to catch up",
-      "url": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
-      "score": 282,
-      "comments": 301,
-      "author": "simonask"
+      "title": "NPM crossed 1T monthly downloads in September",
+      "url": "https://jonchurch.com/npm-global-trend/",
+      "score": 70,
+      "comments": 43,
+      "author": "jonchurch_"
     },
     {
       "rank": 29,
-      "title": "Backblaze sending the names of files on B2 to an ad tracker again",
-      "url": "https://bsky.app/profile/simon.overgrown.garden/post/3n2wkmsxzik2b",
-      "score": 217,
-      "comments": 41,
-      "author": "CTOSian"
+      "title": "Getting to Go: The Journey of Go's Garbage Collector (2018)",
+      "url": "https://go.dev/blog/ismmkeynote",
+      "score": 51,
+      "comments": 4,
+      "author": "valyala"
     },
     {
       "rank": 30,
-      "title": "Jovial J73 Compiler",
-      "url": "https://github.com/Zaneham/jovial-compiler",
-      "score": 6,
-      "comments": 0,
-      "author": "Bluestein"
+      "title": "Don't Trust People Who Talk Like This",
+      "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+      "score": 938,
+      "comments": 416,
+      "author": "baud147258"
     }
   ]
 }

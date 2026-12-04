@@ -1,245 +1,245 @@
 {
-  "updatedAt": "2026-12-03T03:22:25.411Z",
+  "updatedAt": "2026-12-04T04:56:10.076Z",
   "stories": [
     {
       "rank": 1,
-      "title": "NSA advises immediate transition to post-quantum cryptography",
-      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-      "score": 1714,
-      "comments": 889,
-      "author": "intunderflow"
+      "title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
+      "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+      "score": 18,
+      "comments": 0,
+      "author": "FiderHi"
     },
     {
       "rank": 2,
-      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-      "score": 523,
-      "comments": 129,
-      "author": "cpach"
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "score": 290,
+      "comments": 173,
+      "author": "James_Stryker_D"
     },
     {
       "rank": 3,
-      "title": "What to Make of the NSA Advisory",
-      "url": "https://words.filippo.io/nsa-advisory/",
-      "score": 617,
-      "comments": 187,
-      "author": "jvdheyden"
+      "title": "Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "score": 338,
+      "comments": 66,
+      "author": "Philpax"
     },
     {
       "rank": 4,
-      "title": "The end of freelance web development",
-      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-      "score": 388,
-      "comments": 358,
-      "author": "vishnugupta"
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "score": 267,
+      "comments": 54,
+      "author": "bobbitybobob"
     },
     {
       "rank": 5,
-      "title": "The E-ink Computing Challenge",
-      "url": "https://riddle.press/the-e-ink-computing-challenge/",
-      "score": 44,
-      "comments": 10,
-      "author": "wilabroard"
+      "title": "How far behind are open-weight models?",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "score": 584,
+      "comments": 467,
+      "author": "ModelForge"
     },
     {
       "rank": 6,
-      "title": "Nvidia partners with SpaceX to launch datacenters into space",
-      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
-      "score": 344,
-      "comments": 1018,
-      "author": "jonbaer"
+      "title": "Rex is now available to everyone",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "score": 745,
+      "comments": 257,
+      "author": "kylebarron"
     },
     {
       "rank": 7,
-      "title": "The Michigan Left is a clever highway fix for cutting left-turn crashes",
-      "url": "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/",
-      "score": 163,
-      "comments": 206,
-      "author": "NaOH"
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "score": 366,
+      "comments": 63,
+      "author": "tatersolid"
     },
     {
       "rank": 8,
-      "title": "After a year of tinkering, my factory is finally running smoothly",
-      "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
-      "score": 103,
-      "comments": 173,
-      "author": "flimp"
+      "title": "Qwen4 35B A3B – Artificial Analysis",
+      "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
+      "score": 14,
+      "comments": 2,
+      "author": "cobychapple"
     },
     {
       "rank": 9,
-      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
-      "url": "https://8e9f.github.io/amber_eye/",
-      "score": 194,
-      "comments": 91,
-      "author": "gcmeplz"
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "score": 794,
+      "comments": 416,
+      "author": "jupenur"
     },
     {
       "rank": 10,
-      "title": "Zig gets improved float parser/formatter",
-      "url": "https://codeberg.org/ziglang/zig/pulls/37793",
-      "score": 182,
-      "comments": 46,
-      "author": "Retro_Dev"
+      "title": "Laravel for COBOL",
+      "url": "https://github.com/pihedy/laravel-cobol",
+      "score": 407,
+      "comments": 126,
+      "author": "choult"
     },
     {
       "rank": 11,
-      "title": "Laravel Go",
-      "url": "https://github.com/laravel/go",
-      "score": 168,
-      "comments": 132,
-      "author": "adrianthedev"
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "score": 448,
+      "comments": 150,
+      "author": "cmrdporcupine"
     },
     {
       "rank": 12,
-      "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
-      "url": "https://guitarist.tools",
-      "score": 88,
-      "comments": 33,
-      "author": "mgechev"
+      "title": "Prelude 9B open European model",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "score": 840,
+      "comments": 211,
+      "author": "magru"
     },
     {
       "rank": 13,
-      "title": "Ask HN: Who is hiring? (December 2026)",
-      "url": "https://news.ycombinator.com/item?id=50716606",
-      "score": 177,
-      "comments": 211,
-      "author": "whoishiring"
+      "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
+      "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+      "score": 146,
+      "comments": 51,
+      "author": "olaird25"
     },
     {
       "rank": 14,
-      "title": "Anthropic and OpenAI should release their secret internal models",
-      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-      "score": 582,
-      "comments": 379,
-      "author": "jekude"
+      "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
+      "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+      "score": 198,
+      "comments": 106,
+      "author": "thehoff"
     },
     {
       "rank": 15,
-      "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
-      "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
-      "score": 159,
-      "comments": 158,
-      "author": "cf100clunk"
+      "title": "Launching S3 Wormhole",
+      "url": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
+      "score": 183,
+      "comments": 52,
+      "author": "lewww"
     },
     {
       "rank": 16,
-      "title": "Meta Announces IRL App",
-      "url": "https://irl.meta.com/",
-      "score": 108,
-      "comments": 117,
-      "author": "brianhama"
+      "title": "Fingerprinting Chess Players by Their Move Timings",
+      "url": "https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings",
+      "score": 111,
+      "comments": 35,
+      "author": "healeycodes"
     },
     {
       "rank": 17,
-      "title": "Kagi Us-East4 Outage",
-      "url": "https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95",
-      "score": 97,
-      "comments": 26,
-      "author": "natebc"
+      "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
+      "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+      "score": 248,
+      "comments": 188,
+      "author": "latexr"
     },
     {
       "rank": 18,
-      "title": "Subminute CI",
-      "url": "https://engineering.moab.com/posts/subminute-ci/",
-      "score": 138,
-      "comments": 53,
-      "author": "tamentis"
+      "title": "Am I a developer or just a good Googler? (2013)",
+      "url": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
+      "score": 17,
+      "comments": 4,
+      "author": "bariumbitmap"
     },
     {
       "rank": 19,
-      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-      "score": 208,
-      "comments": 217,
-      "author": "ivorius"
+      "title": "Jensen Huang’s defiant approach during appearance before Senate committee",
+      "url": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
+      "score": 146,
+      "comments": 459,
+      "author": "JumpCrisscross"
     },
     {
       "rank": 20,
-      "title": "Ask HN: Who wants to be hired? (December 2026)",
-      "url": "https://news.ycombinator.com/item?id=50716605",
-      "score": 92,
-      "comments": 463,
-      "author": "whoishiring"
+      "title": "Flux 3.1 Image",
+      "url": "https://bfl.ai/blog/flux-3-1",
+      "score": 125,
+      "comments": 41,
+      "author": "leumon"
     },
     {
       "rank": 21,
-      "title": "Truss: A programming language optimized for agent-written software",
-      "url": "https://github.com/finiteloop/truss",
-      "score": 104,
-      "comments": 76,
-      "author": "sram1337"
+      "title": "Personal Finance in Claude",
+      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+      "score": 107,
+      "comments": 126,
+      "author": "alwillis"
     },
     {
       "rank": 22,
-      "title": "Show HN: Pryzmera – Fast PDF viewer fully rendering on the GPU",
-      "url": "https://pryzmera.com/",
-      "score": 123,
-      "comments": 53,
-      "author": "RedMindZ"
+      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "score": 12,
+      "comments": 2,
+      "author": "ryan_j_naughton"
     },
     {
       "rank": 23,
-      "title": "JOP – Java Optimized Processor",
-      "url": "https://www.jopdesign.com/",
-      "score": 25,
+      "title": "The post-quantum right answers for December 2026",
+      "url": "https://www.latacora.com/blog/post-quantum-right-answers-december-2026/",
+      "score": 22,
       "comments": 9,
-      "author": "gjvc"
+      "author": "DASD"
     },
     {
       "rank": 24,
-      "title": "AI adoption is an org design problem",
-      "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
-      "score": 133,
-      "comments": 108,
-      "author": "kevinmannix"
+      "title": "Certificate Transparency Search: All CT Logs, Free JSON API",
+      "url": "https://ctlogs.dev/",
+      "score": 18,
+      "comments": 0,
+      "author": "sea-gold"
     },
     {
       "rank": 25,
-      "title": "OpenSSH Post-Quantum Cryptography",
-      "url": "https://www.openssh.org/pq.html",
-      "score": 196,
-      "comments": 21,
-      "author": "pmontra"
+      "title": "Honeypots that hack the hacking agent back",
+      "url": "https://github.com/NebuSec/ArtexPot",
+      "score": 57,
+      "comments": 17,
+      "author": "_____k"
     },
     {
       "rank": 26,
-      "title": "Open Source Theater: How to Fake a Multinational on a Hobby Budget",
-      "url": "https://jcoffey.dev/articles/open-source-theater/",
-      "score": 5,
-      "comments": 0,
-      "author": "wolfi1"
+      "title": "Steller's sea cow: First historical extinction of a marine mammal at human hands",
+      "url": "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html",
+      "score": 162,
+      "comments": 54,
+      "author": "zeristor"
     },
     {
       "rank": 27,
-      "title": "Finding faster quantum algorithms with agents and formal verification",
-      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-      "score": 108,
-      "comments": 20,
-      "author": "rbanffy"
+      "title": "NixOS 26.11",
+      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+      "score": 429,
+      "comments": 180,
+      "author": "lostmsu"
     },
     {
       "rank": 28,
-      "title": "NPM crossed 1T monthly downloads in September",
-      "url": "https://jonchurch.com/npm-global-trend/",
-      "score": 70,
-      "comments": 43,
-      "author": "jonchurch_"
+      "title": "All software sucks (2007)",
+      "url": "https://harmful.cat-v.org/software/",
+      "score": 194,
+      "comments": 224,
+      "author": "archargelod"
     },
     {
       "rank": 29,
-      "title": "Getting to Go: The Journey of Go's Garbage Collector (2018)",
-      "url": "https://go.dev/blog/ismmkeynote",
-      "score": 51,
-      "comments": 4,
-      "author": "valyala"
+      "title": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
+      "url": "https://playground.archlang.uk/",
+      "score": 203,
+      "comments": 57,
+      "author": "chanmeng"
     },
     {
       "rank": 30,
-      "title": "Don't Trust People Who Talk Like This",
-      "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
-      "score": 938,
-      "comments": 416,
-      "author": "baud147258"
+      "title": "This Lady Is Hitting Every Shop in NYC (2024)",
+      "url": "https://annekadet.substack.com/p/locavore",
+      "score": 118,
+      "comments": 46,
+      "author": "NaOH"
     }
   ]
 }

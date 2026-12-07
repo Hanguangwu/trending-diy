@@ -1,245 +1,245 @@
 {
-  "updatedAt": "2026-12-06T12:49:21.692Z",
+  "updatedAt": "2026-12-07T14:33:55.956Z",
   "stories": [
     {
       "rank": 1,
-      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-      "score": 241,
-      "comments": 49,
-      "author": "weeha"
+      "title": "RCE Exploit in TeamViewer",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "score": 254,
+      "comments": 60,
+      "author": "gaybees"
     },
     {
       "rank": 2,
-      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
-      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
-      "score": 145,
-      "comments": 64,
-      "author": "lucamark"
+      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "score": 212,
+      "comments": 59,
+      "author": "quintussss"
     },
     {
       "rank": 3,
-      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-      "score": 270,
-      "comments": 86,
-      "author": "gmays"
+      "title": "The smooth 4D Poincaré conjecture is false",
+      "url": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/",
+      "score": 75,
+      "comments": 32,
+      "author": "goatley"
     },
     {
       "rank": 4,
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "score": 1141,
-      "comments": 759,
-      "author": "aghuang"
+      "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+      "url": "https://wasmdroid.dev/",
+      "score": 127,
+      "comments": 30,
+      "author": "lucamark"
     },
     {
       "rank": 5,
-      "title": "Minisign 2 Is Here",
-      "url": "https://00f.net/2026/12/04/minisign2/",
-      "score": 104,
-      "comments": 11,
-      "author": "chmaynard"
+      "title": "Hardware design rules you should never break",
+      "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
+      "score": 416,
+      "comments": 120,
+      "author": "teleforce"
     },
     {
       "rank": 6,
-      "title": "Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens",
-      "url": "https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens",
-      "score": 57,
-      "comments": 4,
-      "author": "tsaki"
+      "title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
+      "url": "https://news.ycombinator.com/item?id=50795410",
+      "score": 25,
+      "comments": 8,
+      "author": "jamesdwilson"
     },
     {
       "rank": 7,
-      "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
-      "url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
-      "score": 180,
-      "comments": 38,
-      "author": "ColinWright"
+      "title": "Z86_PC – Full PC Platform and FPGA SoC for Z86",
+      "url": "https://github.com/nand2mario/z86_pc",
+      "score": 36,
+      "comments": 4,
+      "author": "bananaboy"
     },
     {
       "rank": 8,
-      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-      "score": 205,
-      "comments": 81,
-      "author": "rexbee"
+      "title": "When your kids cut snowflakes this December, teach them prime factorization",
+      "url": "https://moultano.wordpress.com/2026/05/01/cutting-snowflakes-and-prime-factorization/",
+      "score": 66,
+      "comments": 31,
+      "author": "moultano"
     },
     {
       "rank": 9,
-      "title": "The bitter lesson for agent memory",
-      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-      "score": 387,
-      "comments": 124,
-      "author": "tosh"
+      "title": "Formally verifying Erlang/Elixir programs with embedded Lean proofs",
+      "url": "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean",
+      "score": 100,
+      "comments": 11,
+      "author": "encyclopedism"
     },
     {
       "rank": 10,
-      "title": "The Busy Beaver Frontier (2020) [pdf]",
-      "url": "https://www.scottaaronson.com/papers/bb.pdf",
-      "score": 10,
-      "comments": 1,
-      "author": "srcreigh"
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "score": 131,
+      "comments": 33,
+      "author": "fbrusch"
     },
     {
       "rank": 11,
-      "title": "OpenBridge, a modern standard for industrial UIs",
-      "url": "https://www.openbridge.no",
-      "score": 357,
-      "comments": 77,
-      "author": "starkparker"
+      "title": "Tesla, SpaceX Call Off Merger Talks",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV",
+      "score": 96,
+      "comments": 48,
+      "author": "berkeleyjunk"
     },
     {
       "rank": 12,
-      "title": "I gave Claude a $100 drone and some instructions",
-      "url": "https://oleksgorpynich.com/blog/claude-drone",
-      "score": 229,
-      "comments": 83,
-      "author": "oleksg"
+      "title": "So all software is free as in money now?",
+      "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+      "score": 180,
+      "comments": 153,
+      "author": "self"
     },
     {
       "rank": 13,
-      "title": "The need for at least a third mobile OS option",
-      "url": "https://blog.ovalerio.net/archives/3359",
-      "score": 317,
-      "comments": 266,
-      "author": "brazukadev"
+      "title": "FreeCAD 26.3 released, moving to three releases a year",
+      "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+      "score": 242,
+      "comments": 147,
+      "author": "AlenaSato"
     },
     {
       "rank": 14,
-      "title": "Open Music Theory",
-      "url": "https://viva.pressbooks.pub/openmusictheory/",
-      "score": 193,
-      "comments": 38,
-      "author": "gregsadetsky"
+      "title": "Optimizing beyond the compiler with kernel‑checked equivalence proofs",
+      "url": "https://tacitresearch.com/blog/proved-faster-machine-code/",
+      "score": 9,
+      "comments": 1,
+      "author": "nathan-barry"
     },
     {
       "rank": 15,
-      "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
-      "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
-      "score": 107,
-      "comments": 19,
-      "author": "froh"
+      "title": "Show HN: Low-Poly Version of Helsinki",
+      "url": "https://helsinki.catjam.fi/",
+      "score": 53,
+      "comments": 18,
+      "author": "wyozi"
     },
     {
       "rank": 16,
-      "title": "Mistral Vibe: The coding agent for chonky codebases",
-      "url": "https://mistral.ai/products/vibe/",
-      "score": 435,
-      "comments": 152,
-      "author": "doener"
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "score": 400,
+      "comments": 402,
+      "author": "m-hodges"
     },
     {
       "rank": 17,
-      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
-      "url": "https://github.com/ActionRetro/nugget-linux",
-      "score": 151,
-      "comments": 41,
-      "author": "hochmartinez"
+      "title": "The Flattening of Culture Enters the A.I. Era",
+      "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
+      "score": 13,
+      "comments": 5,
+      "author": "rubslopes"
     },
     {
       "rank": 18,
-      "title": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
-      "url": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812",
-      "score": 28,
-      "comments": 15,
-      "author": "sucuri2"
+      "title": "Visited Links Are Purple",
+      "url": "https://dbushell.com/2026/11/16/visited-links/",
+      "score": 163,
+      "comments": 74,
+      "author": "surprisetalk"
     },
     {
       "rank": 19,
-      "title": "How Hot Are Mitochondria?",
-      "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
-      "score": 7,
-      "comments": 0,
-      "author": "mleighton"
+      "title": "I Found an RCE on www.google.com",
+      "url": "https://simonkoeck.com/writeups/google-formbox-django-template-rce",
+      "score": 53,
+      "comments": 5,
+      "author": "meetpateltech"
     },
     {
       "rank": 20,
-      "title": "Yes, P-256 is probably cooked",
-      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
-      "score": 351,
-      "comments": 190,
-      "author": "int08h"
+      "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+      "score": 195,
+      "comments": 147,
+      "author": "eatitraw"
     },
     {
       "rank": 21,
-      "title": "Two-Photon Mesoscope",
-      "url": "https://github.com/benkrasnow/Two_photon_mesoscope",
-      "score": 68,
-      "comments": 9,
-      "author": "tobr"
+      "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
+      "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
+      "score": 67,
+      "comments": 18,
+      "author": "ifiamyourllm"
     },
     {
       "rank": 22,
-      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-      "url": "https://dreamstation.systems/personal/dkimdebian.html",
-      "score": 220,
-      "comments": 37,
-      "author": "robinpie"
+      "title": "Cracking the cryptogram in a Zürich law firm's window",
+      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+      "score": 586,
+      "comments": 96,
+      "author": "thetrustworthy"
     },
     {
       "rank": 23,
-      "title": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
-      "url": "https://github.com/baidu/Unlimited-SVG/",
-      "score": 91,
-      "comments": 8,
-      "author": "tingletech"
+      "title": "Chess Openings",
+      "url": "https://chess-visualization.joshuadam.com/",
+      "score": 140,
+      "comments": 74,
+      "author": "jonbaer"
     },
     {
       "rank": 24,
-      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-      "score": 83,
-      "comments": 22,
-      "author": "tomrod"
+      "title": "I randomly started caring about coconut water",
+      "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+      "score": 515,
+      "comments": 324,
+      "author": "mcbobgorge"
     },
     {
       "rank": 25,
-      "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2 (Benchmark)",
-      "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
-      "score": 8,
-      "comments": 6,
-      "author": "charlie42"
+      "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+      "url": "https://chetaslua.github.io/pelican-ride/",
+      "score": 610,
+      "comments": 137,
+      "author": "FiderHi"
     },
     {
       "rank": 26,
-      "title": "Handling dates and times in SQL queries with PostgreSQL",
-      "url": "https://www.mon-code.net/post/186/handling-dates-and-times-in-sql-queries-with-postgresql",
-      "score": 7,
-      "comments": 5,
-      "author": "metfan"
+      "title": "Tesla and SpaceX end talks over blockbuster merger",
+      "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+      "score": 45,
+      "comments": 23,
+      "author": "ViktorRay"
     },
     {
       "rank": 27,
-      "title": "Owls in Towels",
-      "url": "https://owlsintowels.org/",
-      "score": 524,
-      "comments": 50,
-      "author": "jjgreen"
+      "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+      "url": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
+      "score": 210,
+      "comments": 78,
+      "author": "robrain"
     },
     {
       "rank": 28,
-      "title": "Cryptography rumors are getting more specific",
-      "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
-      "score": 221,
-      "comments": 145,
-      "author": "christophetd"
+      "title": "Intel confirms hyper-threading flaw across multiple CPU generations",
+      "url": "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned",
+      "score": 366,
+      "comments": 163,
+      "author": "lucamark"
     },
     {
       "rank": 29,
-      "title": "They should be dead: how snow insects survive freezing temps",
-      "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
-      "score": 28,
-      "comments": 4,
-      "author": "titusblair"
+      "title": "Sift: The Lisp formatter I kept trying to write (+lint and LSP)",
+      "url": "https://jointhefreeworld.org/blog/articles/lisps/sift-the-lisp-formatter-i-kept-trying-to-write/",
+      "score": 44,
+      "comments": 37,
+      "author": "jjba23"
     },
     {
       "rank": 30,
-      "title": "Your Attention Costs $100k",
-      "url": "https://tornikeo.com/your-attention-costs-100k/",
-      "score": 1183,
-      "comments": 481,
-      "author": "tornikeo"
+      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+      "url": "https://github.com/matu6968/open-mt7601u-fw",
+      "score": 209,
+      "comments": 71,
+      "author": "mateusz6768"
     }
   ]
 }

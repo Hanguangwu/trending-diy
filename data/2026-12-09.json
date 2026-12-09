@@ -1,0 +1,422 @@
+{
+  "date": "2026-12-09",
+  "updatedAt": "2026-12-09T17:33:54.399Z",
+  "github": {
+    "updatedAt": "2026-12-09T17:33:52.409Z",
+    "repos": [
+      {
+        "rank": 1,
+        "author": "ChromeDevTools",
+        "name": "chrome-devtools-mcp",
+        "fullName": "ChromeDevTools/chrome-devtools-mcp",
+        "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+        "description": "Chrome DevTools for coding agents",
+        "language": "TypeScript",
+        "languageColor": "#3178c6",
+        "starsToday": 0,
+        "totalStars": 62822,
+        "forks": 5290,
+        "builtBy": [
+          {
+            "username": "OrKoN",
+            "avatar": "https://avatars.githubusercontent.com/u/399150?s=40&40&v=4"
+          },
+          {
+            "username": "Lightning00Blade",
+            "avatar": "https://avatars.githubusercontent.com/u/34244704?s=40&40&v=4"
+          },
+          {
+            "username": "yulunz",
+            "avatar": "https://avatars.githubusercontent.com/u/11618243?s=40&40&v=4"
+          },
+          {
+            "username": "browser-automation-bot",
+            "avatar": "https://avatars.githubusercontent.com/u/133232582?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "author": "magnitudedev",
+        "name": "magnitude",
+        "fullName": "magnitudedev/magnitude",
+        "url": "https://github.com/magnitudedev/magnitude",
+        "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "language": "Rust",
+        "languageColor": "#dea584",
+        "starsToday": 0,
+        "totalStars": 14449,
+        "forks": 1218,
+        "builtBy": [
+          {
+            "username": "anerli",
+            "avatar": "https://avatars.githubusercontent.com/u/28166244?s=40&40&v=4"
+          },
+          {
+            "username": "thrgreenwald",
+            "avatar": "https://avatars.githubusercontent.com/u/32600629?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "ambikeesshh",
+            "avatar": "https://avatars.githubusercontent.com/u/224122452?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "author": "BitterSecurity",
+        "name": "Decepticon",
+        "fullName": "BitterSecurity/Decepticon",
+        "url": "https://github.com/BitterSecurity/Decepticon",
+        "description": "Autonomous Hacking Agent for Red Team",
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "starsToday": 0,
+        "totalStars": 9700,
+        "forks": 1870,
+        "builtBy": [
+          {
+            "username": "PurpleCHOIms",
+            "avatar": "https://avatars.githubusercontent.com/u/31537001?s=40&40&v=4"
+          },
+          {
+            "username": "NetVar1337",
+            "avatar": "https://avatars.githubusercontent.com/u/89574102?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "ChazyTheBest",
+            "avatar": "https://avatars.githubusercontent.com/u/654229?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "author": "unslothai",
+        "name": "unsloth",
+        "fullName": "unslothai/unsloth",
+        "url": "https://github.com/unslothai/unsloth",
+        "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "starsToday": 0,
+        "totalStars": 82775,
+        "forks": 7963,
+        "builtBy": [
+          {
+            "username": "danielhanchen",
+            "avatar": "https://avatars.githubusercontent.com/u/23090290?s=40&40&v=4"
+          },
+          {
+            "username": "shimmyshimmer",
+            "avatar": "https://avatars.githubusercontent.com/u/107991372?s=40&40&v=4"
+          },
+          {
+            "username": "NilayYadav",
+            "avatar": "https://avatars.githubusercontent.com/u/118994073?s=40&40&v=4"
+          },
+          {
+            "username": "rolandtannous",
+            "avatar": "https://avatars.githubusercontent.com/u/115670425?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "author": "hindsightai",
+        "name": "hindsight",
+        "fullName": "hindsightai/hindsight",
+        "url": "https://github.com/hindsightai/hindsight",
+        "description": "Hindsight: Agent Memory That Learns",
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "starsToday": 0,
+        "totalStars": 68155,
+        "forks": 8197,
+        "builtBy": [
+          {
+            "username": "nicoloboschi",
+            "avatar": "https://avatars.githubusercontent.com/u/23314389?s=40&40&v=4"
+          },
+          {
+            "username": "benfrank241",
+            "avatar": "https://avatars.githubusercontent.com/u/62250174?s=40&40&v=4"
+          },
+          {
+            "username": "cdbartholomew",
+            "avatar": "https://avatars.githubusercontent.com/u/22917476?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "r266-tech",
+            "avatar": "https://avatars.githubusercontent.com/u/233881301?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "author": "ruvnet",
+        "name": "ruflo",
+        "fullName": "ruvnet/ruflo",
+        "url": "https://github.com/ruvnet/ruflo",
+        "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+        "language": "TypeScript",
+        "languageColor": "#3178c6",
+        "starsToday": 0,
+        "totalStars": 83720,
+        "forks": 9881,
+        "builtBy": [
+          {
+            "username": "ruvnet",
+            "avatar": "https://avatars.githubusercontent.com/u/2934394?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "rudycelekli",
+            "avatar": "https://avatars.githubusercontent.com/u/47457359?s=40&40&v=4"
+          },
+          {
+            "username": "proffesor-for-testing",
+            "avatar": "https://avatars.githubusercontent.com/u/214853444?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "author": "mksglu",
+        "name": "context-mode",
+        "fullName": "mksglu/context-mode",
+        "url": "https://github.com/mksglu/context-mode",
+        "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "language": "JavaScript",
+        "languageColor": "#f1e05a",
+        "starsToday": 0,
+        "totalStars": 35307,
+        "forks": 2436,
+        "builtBy": [
+          {
+            "username": "mksglu",
+            "avatar": "https://avatars.githubusercontent.com/u/6067714?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "ipedro",
+            "avatar": "https://avatars.githubusercontent.com/u/380338?s=40&40&v=4"
+          },
+          {
+            "username": "ousamabenyounes",
+            "avatar": "https://avatars.githubusercontent.com/u/2910651?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "author": "PurpleDoubleD",
+        "name": "locally-uncensored",
+        "fullName": "PurpleDoubleD/locally-uncensored",
+        "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+        "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+        "language": "TypeScript",
+        "languageColor": "#3178c6",
+        "starsToday": 0,
+        "totalStars": 6065,
+        "forks": 934,
+        "builtBy": [
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "PurpleDoubleD",
+            "avatar": "https://avatars.githubusercontent.com/u/224399100?s=40&40&v=4"
+          },
+          {
+            "username": "Kizerfluid",
+            "avatar": "https://avatars.githubusercontent.com/u/311560202?s=40&40&v=4"
+          },
+          {
+            "username": "dorengstearns",
+            "avatar": "https://avatars.githubusercontent.com/u/74570837?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "author": "langbot-app",
+        "name": "LangBot",
+        "fullName": "langbot-app/LangBot",
+        "url": "https://github.com/langbot-app/LangBot",
+        "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "starsToday": 0,
+        "totalStars": 20458,
+        "forks": 1936,
+        "builtBy": [
+          {
+            "username": "RockChinQ",
+            "avatar": "https://avatars.githubusercontent.com/u/45992437?s=40&40&v=4"
+          },
+          {
+            "username": "huanghuoguoguo",
+            "avatar": "https://avatars.githubusercontent.com/u/60681390?s=40&40&v=4"
+          },
+          {
+            "username": "multica-agent",
+            "avatar": "https://avatars.githubusercontent.com/u/280515704?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "dadachann",
+            "avatar": "https://avatars.githubusercontent.com/u/185672915?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "author": "ethanplusai",
+        "name": "sellbird",
+        "fullName": "ethanplusai/sellbird",
+        "url": "https://github.com/ethanplusai/sellbird",
+        "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "starsToday": 0,
+        "totalStars": 9572,
+        "forks": 1994,
+        "builtBy": [
+          {
+            "username": "ethanplusai",
+            "avatar": "https://avatars.githubusercontent.com/u/249879463?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "gabrielaoimevbore-beep",
+            "avatar": "https://avatars.githubusercontent.com/u/324858924?s=40&40&v=4"
+          },
+          {
+            "username": "thekasyap",
+            "avatar": "https://avatars.githubusercontent.com/u/113460291?s=40&40&v=4"
+          },
+          {
+            "username": "xiaoheiai4719-collab",
+            "avatar": "https://avatars.githubusercontent.com/u/336808523?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 11,
+        "author": "rancher",
+        "name": "rancher",
+        "fullName": "rancher/rancher",
+        "url": "https://github.com/rancher/rancher",
+        "description": "Complete container management platform",
+        "language": "Go",
+        "languageColor": "#00ADD8",
+        "starsToday": 0,
+        "totalStars": 26336,
+        "forks": 3282,
+        "builtBy": [
+          {
+            "username": "ibuildthecloud",
+            "avatar": "https://avatars.githubusercontent.com/u/1754002?s=40&40&v=4"
+          },
+          {
+            "username": "kinarashah",
+            "avatar": "https://avatars.githubusercontent.com/u/16870565?s=40&40&v=4"
+          },
+          {
+            "username": "dramich",
+            "avatar": "https://avatars.githubusercontent.com/u/13897607?s=40&40&v=4"
+          },
+          {
+            "username": "jakefhyde",
+            "avatar": "https://avatars.githubusercontent.com/u/33796120?s=40&40&v=4"
+          },
+          {
+            "username": "jiaqiluo",
+            "avatar": "https://avatars.githubusercontent.com/u/6218999?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 12,
+        "author": "XiaomingX",
+        "name": "ai-money-maker-handbook",
+        "fullName": "XiaomingX/ai-money-maker-handbook",
+        "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+        "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+        "language": "CSS",
+        "languageColor": "#663399",
+        "starsToday": 0,
+        "totalStars": 9542,
+        "forks": 886,
+        "builtBy": [
+          {
+            "username": "XiaomingX",
+            "avatar": "https://avatars.githubusercontent.com/u/5387930?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 13,
+        "author": "elastic",
+        "name": "elasticsearch",
+        "fullName": "elastic/elasticsearch",
+        "url": "https://github.com/elastic/elasticsearch",
+        "description": "Free and Open Source, Distributed, RESTful Search Engine",
+        "language": "Java",
+        "languageColor": "#b07219",
+        "starsToday": 0,
+        "totalStars": 79170,
+        "forks": 26182,
+        "builtBy": [
+          {
+            "username": "elasticsearchmachine",
+            "avatar": "https://avatars.githubusercontent.com/u/58790826?s=40&40&v=4"
+          },
+          {
+            "username": "kimchy",
+            "avatar": "https://avatars.githubusercontent.com/u/41300?s=40&40&v=4"
+          },
+          {
+            "username": "martijnvg",
+            "avatar": "https://avatars.githubusercontent.com/u/580421?s=40&40&v=4"
+          },
+          {
+            "username": "nik9000",
+            "avatar": "https://avatars.githubusercontent.com/u/215970?s=40&40&v=4"
+          },
+          {
+            "username": "s1monw",
+            "avatar": "https://avatars.githubusercontent.com/u/973334?s=40&40&v=4"
+          }
+        ]
+      }
+    ]
+  },
+  "productHunt": null,
+  "hackerNews": null
+}

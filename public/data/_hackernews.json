@@ -1,245 +1,245 @@
 {
-  "updatedAt": "2026-12-09T17:33:54.391Z",
+  "updatedAt": "2026-12-10T19:08:40.626Z",
   "stories": [
     {
       "rank": 1,
-      "title": "Theta. The first foundation model of neural networks",
-      "url": "https://weightspacelabs.ai/theta/",
-      "score": 229,
-      "comments": 98,
-      "author": "goatley"
+      "title": "Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "score": 191,
+      "comments": 79,
+      "author": "acossta"
     },
     {
       "rank": 2,
-      "title": "Why are we taking AI executives seriously?",
-      "url": "https://news.ycombinator.com/item?id=50822944",
-      "score": 517,
-      "comments": 406,
-      "author": "blackcatsec"
+      "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+      "url": "https://maccus.fr/en/theta-danish-social-network/",
+      "score": 716,
+      "comments": 327,
+      "author": "qznc"
     },
     {
       "rank": 3,
-      "title": "Anneal – Formal verification for Rust programs in Lean 4",
-      "url": "https://github.com/google/anneal",
-      "score": 643,
-      "comments": 189,
-      "author": "droidjj"
+      "title": "Private equity is making pet care worse, vets and owners say",
+      "url": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care",
+      "score": 164,
+      "comments": 98,
+      "author": "anigbrowl"
     },
     {
       "rank": 4,
-      "title": "Understanding the VP ≠ VNP Proof",
-      "url": "https://www.daniellowengrub.com/blog/2026/11/29/vnp",
-      "score": 41,
-      "comments": 13,
-      "author": "lowdanie"
+      "title": "Qwen-SVG",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "score": 464,
+      "comments": 72,
+      "author": "theanonymousone"
     },
     {
       "rank": 5,
-      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
-      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
-      "score": 386,
-      "comments": 172,
-      "author": "datruck"
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "score": 196,
+      "comments": 24,
+      "author": "acossta"
     },
     {
       "rank": 6,
-      "title": "Nano Banana 3",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "score": 1237,
-      "comments": 568,
-      "author": "ollin"
+      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "score": 881,
+      "comments": 545,
+      "author": "janee"
     },
     {
       "rank": 7,
-      "title": "SwiftCrossUI",
-      "url": "https://swiftcrossui.dev",
-      "score": 32,
-      "comments": 3,
-      "author": "frizlab"
+      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+      "score": 2548,
+      "comments": 645,
+      "author": "hyperknot"
     },
     {
       "rank": 8,
-      "title": "The 10 Levels of Shader Math",
-      "url": "https://fragcoord.xyz/t/tf1bv2g5",
-      "score": 268,
-      "comments": 61,
-      "author": "azhenley"
+      "title": "Raspberry Pi 5 sees suspend to RAM support",
+      "url": "https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/",
+      "score": 191,
+      "comments": 78,
+      "author": "ishikawa"
     },
     {
       "rank": 9,
-      "title": "Anthropic tries to block Claude from being used to crack security systems",
-      "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
-      "score": 18,
-      "comments": 8,
-      "author": "geox"
+      "title": "Wonder where generic drug names come from? Two women in Chicago, that's where",
+      "url": "https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html",
+      "score": 156,
+      "comments": 69,
+      "author": "mooreds"
     },
     {
       "rank": 10,
-      "title": "Hetzner threatened to lock out BetterStack",
-      "url": "https://betterstack.com/blog/hetzner-locks-our-servers/",
-      "score": 141,
-      "comments": 98,
-      "author": "Liriel"
+      "title": "CSS Wrapped 2026",
+      "url": "https://developer.chrome.com/blog/css-wrapped-2026",
+      "score": 9,
+      "comments": 0,
+      "author": "ChrisArchitect"
     },
     {
       "rank": 11,
-      "title": "Moon Bounce Elint: The monitoring of Soviet radars by way of the moon [pdf]",
-      "url": "https://www.cia.gov/resources/csi/static/Moon-Bounce-Elint.pdf",
-      "score": 63,
-      "comments": 21,
-      "author": "Bluestein"
+      "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
+      "url": "https://news.ycombinator.com/item?id=50840177",
+      "score": 90,
+      "comments": 78,
+      "author": "ilyaster"
     },
     {
       "rank": 12,
-      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-      "score": 1018,
-      "comments": 653,
-      "author": "encyclopedism"
+      "title": "The Future of Transistor Wires Is the Topological Conductor",
+      "url": "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors",
+      "score": 28,
+      "comments": 4,
+      "author": "girish_r"
     },
     {
       "rank": 13,
-      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-      "score": 451,
-      "comments": 183,
-      "author": "tptacek"
+      "title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
+      "url": "https://www.youtube.com/watch?v=claxN4oxDuY",
+      "score": 59,
+      "comments": 21,
+      "author": "Betelbuddy"
     },
     {
       "rank": 14,
-      "title": "The Intel 8087 chip: logarithm algorithms",
-      "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
-      "score": 143,
-      "comments": 29,
-      "author": "signa11"
+      "title": "Run iOS 27 as an App on Android",
+      "url": "https://github.com/tiann/iDroid",
+      "score": 472,
+      "comments": 162,
+      "author": "jeswin"
     },
     {
       "rank": 15,
-      "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
-      "url": "https://twitter.com/paulmillr/status/2129049156719427881",
-      "score": 218,
-      "comments": 64,
-      "author": "tech234a"
+      "title": "C# NATS: C# AI and distributed computing",
+      "url": "https://github.com/nats-io/nats.net",
+      "score": 53,
+      "comments": 15,
+      "author": "northlondoner"
     },
     {
       "rank": 16,
-      "title": "I am curious about the anti-AI motivations",
-      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
-      "score": 393,
-      "comments": 981,
-      "author": "tosh"
+      "title": "Programming Vehicles in Games",
+      "url": "https://wassimulator.com/blog/programming-vehicles-in-games",
+      "score": 130,
+      "comments": 32,
+      "author": "sph"
     },
     {
       "rank": 17,
-      "title": "Building a networking switch ASIC chip",
-      "url": "https://essenceia.github.io/projects/expresso/",
-      "score": 179,
-      "comments": 22,
-      "author": "TanZeng"
+      "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
+      "url": "https://news.ycombinator.com/item?id=50840628",
+      "score": 14,
+      "comments": 6,
+      "author": "atarus"
     },
     {
       "rank": 18,
-      "title": "Solving the K8s-1M Problem",
-      "url": "https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/",
-      "score": 22,
-      "comments": 4,
-      "author": "g0xA52A2A"
+      "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+      "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
+      "score": 231,
+      "comments": 116,
+      "author": "toomuchtodo"
     },
     {
       "rank": 19,
-      "title": "State of AI, 2026",
-      "url": "https://openrouter.ai/state-of-ai/2026",
-      "score": 574,
-      "comments": 192,
-      "author": "vinhnx"
+      "title": "Unpatched Critical Vulnerabilities in Orjson",
+      "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+      "score": 152,
+      "comments": 26,
+      "author": "ingve"
     },
     {
       "rank": 20,
-      "title": "The Unruh effect, without the acceleration",
-      "url": "https://physics.aps.org/articles/pdf/10.1103/Physics.19.160",
-      "score": 33,
-      "comments": 8,
-      "author": "marjancek"
+      "title": "Beyond Booleans (2025)",
+      "url": "https://overreacted.io/beyond-booleans/",
+      "score": 29,
+      "comments": 5,
+      "author": "burntcaramel"
     },
     {
       "rank": 21,
-      "title": "Vega",
-      "url": "https://www.nianticspatial.com/blog/vega",
-      "score": 476,
-      "comments": 121,
-      "author": "lnivlac"
+      "title": "OpenWrt: Changes to the Security Support Policy",
+      "url": "https://lists.openwrt.org/pipermail/openwrt-announce/2026-December/000091.html",
+      "score": 47,
+      "comments": 14,
+      "author": "mzajc"
     },
     {
       "rank": 22,
-      "title": "Local LLM development is here?",
-      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-      "score": 460,
-      "comments": 401,
-      "author": "mpweiher"
+      "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+      "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
+      "score": 298,
+      "comments": 94,
+      "author": "LaurensBER"
     },
     {
       "rank": 23,
-      "title": "Why did big pharmaceutical companies abandon antibiotics?",
-      "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
-      "score": 225,
-      "comments": 235,
-      "author": "Brajeshwar"
+      "title": "Why Postgres synchronous replication doesn't have to cost 3x",
+      "url": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
+      "score": 94,
+      "comments": 20,
+      "author": "tee-es-gee"
     },
     {
       "rank": 24,
-      "title": "Ask HN: I'm burned out",
-      "url": "https://news.ycombinator.com/item?id=50808749",
-      "score": 1062,
-      "comments": 571,
-      "author": "allanmacgregor"
+      "title": "Apple tests locking iPhone apps over missed device payments",
+      "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+      "score": 235,
+      "comments": 217,
+      "author": "walterbell"
     },
     {
       "rank": 25,
-      "title": "Ed448 – Goldilocks and Elliptic Curve Cryptography",
-      "url": "https://www.johndcook.com/blog/2026/12/06/ed448/",
-      "score": 120,
-      "comments": 46,
-      "author": "zdw"
+      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+      "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+      "score": 172,
+      "comments": 64,
+      "author": "romania1"
     },
     {
       "rank": 26,
-      "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
-      "url": "https://daemonless.io/",
-      "score": 103,
-      "comments": 11,
-      "author": "mr_person"
+      "title": "ShinyHunters' FBI hack hit 100k people, including judges, White House staff",
+      "url": "https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/",
+      "score": 106,
+      "comments": 26,
+      "author": "geox"
     },
     {
       "rank": 27,
-      "title": "On Czech Cubist architecture",
-      "url": "https://newcriterion.com/article/czech-please/",
-      "score": 48,
-      "comments": 9,
-      "author": "beatstop"
+      "title": "How to Cite a Fried Egg",
+      "url": "https://joinreboot.org/p/how-to-cite-a-fried-egg",
+      "score": 61,
+      "comments": 11,
+      "author": "NaOH"
     },
     {
       "rank": 28,
-      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
-      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
-      "score": 250,
-      "comments": 78,
-      "author": "qainsights"
+      "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+      "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+      "score": 225,
+      "comments": 52,
+      "author": "wondersky"
     },
     {
       "rank": 29,
-      "title": "Years Long Infiltration of a Clearnet Pedophile Advocacy Network",
-      "url": "https://gpatricksec.substack.com/p/hidden-in-plain-site-a-years-long",
-      "score": 4,
-      "comments": 0,
-      "author": "firefax"
+      "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+      "url": "https://olo-desktop.com/",
+      "score": 556,
+      "comments": 281,
+      "author": "akka47"
     },
     {
       "rank": 30,
-      "title": "The New Autodidacts",
-      "url": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
-      "score": 220,
-      "comments": 89,
-      "author": "samclemens"
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "score": 319,
+      "comments": 201,
+      "author": "wondersky"
     }
   ]
 }

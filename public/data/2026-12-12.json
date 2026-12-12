@@ -1,0 +1,399 @@
+{
+  "date": "2026-12-12",
+  "updatedAt": "2026-12-12T19:11:55.141Z",
+  "github": {
+    "updatedAt": "2026-12-12T19:11:53.350Z",
+    "repos": [
+      {
+        "rank": 1,
+        "author": "mksglu",
+        "name": "context-mode",
+        "fullName": "mksglu/context-mode",
+        "url": "https://github.com/mksglu/context-mode",
+        "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "language": "JavaScript",
+        "languageColor": "#f1e05a",
+        "starsToday": 0,
+        "totalStars": 37722,
+        "forks": 2754,
+        "builtBy": [
+          {
+            "username": "mksglu",
+            "avatar": "https://avatars.githubusercontent.com/u/6067714?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "ipedro",
+            "avatar": "https://avatars.githubusercontent.com/u/380338?s=40&40&v=4"
+          },
+          {
+            "username": "ousamabenyounes",
+            "avatar": "https://avatars.githubusercontent.com/u/2910651?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "author": "zed-industries",
+        "name": "gpui",
+        "fullName": "zed-industries/gpui",
+        "url": "https://github.com/zed-industries/gpui",
+        "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+        "language": "Rust",
+        "languageColor": "#dea584",
+        "starsToday": 0,
+        "totalStars": 5876,
+        "forks": 566,
+        "builtBy": [
+          {
+            "username": "Veykril",
+            "avatar": "https://avatars.githubusercontent.com/u/3757771?s=40&40&v=4"
+          },
+          {
+            "username": "Anthony-Eid",
+            "avatar": "https://avatars.githubusercontent.com/u/56899983?s=40&40&v=4"
+          },
+          {
+            "username": "reflectronic",
+            "avatar": "https://avatars.githubusercontent.com/u/27514983?s=40&40&v=4"
+          },
+          {
+            "username": "SomeoneToIgnore",
+            "avatar": "https://avatars.githubusercontent.com/u/2690773?s=40&40&v=4"
+          },
+          {
+            "username": "ConradIrwin",
+            "avatar": "https://avatars.githubusercontent.com/u/94272?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "author": "langbot-app",
+        "name": "LangBot",
+        "fullName": "langbot-app/LangBot",
+        "url": "https://github.com/langbot-app/LangBot",
+        "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "starsToday": 0,
+        "totalStars": 23787,
+        "forks": 2518,
+        "builtBy": [
+          {
+            "username": "RockChinQ",
+            "avatar": "https://avatars.githubusercontent.com/u/45992437?s=40&40&v=4"
+          },
+          {
+            "username": "huanghuoguoguo",
+            "avatar": "https://avatars.githubusercontent.com/u/60681390?s=40&40&v=4"
+          },
+          {
+            "username": "multica-agent",
+            "avatar": "https://avatars.githubusercontent.com/u/280515704?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "dadachann",
+            "avatar": "https://avatars.githubusercontent.com/u/185672915?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "author": "BaaRai",
+        "name": "ARTEX",
+        "fullName": "BaaRai/ARTEX",
+        "url": "https://github.com/BaaRai/ARTEX",
+        "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+        "language": "Go",
+        "languageColor": "#00ADD8",
+        "starsToday": 0,
+        "totalStars": 38920,
+        "forks": 14263,
+        "builtBy": [
+          {
+            "username": "BaaRai",
+            "avatar": "https://avatars.githubusercontent.com/u/130491490?s=40&40&v=4"
+          },
+          {
+            "username": "Autumn-27",
+            "avatar": "https://avatars.githubusercontent.com/u/53844290?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "Coff0xc",
+            "avatar": "https://avatars.githubusercontent.com/u/184964491?s=40&40&v=4"
+          },
+          {
+            "username": "neouks",
+            "avatar": "https://avatars.githubusercontent.com/u/26845888?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "author": "PathOfBuildingCommunity",
+        "name": "PathOfBuilding-PoE2",
+        "fullName": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+        "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+        "description": "",
+        "language": "Lua",
+        "languageColor": "#000080",
+        "starsToday": 0,
+        "totalStars": 2174,
+        "forks": 897,
+        "builtBy": [
+          {
+            "username": "Wires77",
+            "avatar": "https://avatars.githubusercontent.com/u/1209372?s=40&40&v=4"
+          },
+          {
+            "username": "LocalIdentity",
+            "avatar": "https://avatars.githubusercontent.com/u/31035929?s=40&40&v=4"
+          },
+          {
+            "username": "ppoelzl",
+            "avatar": "https://avatars.githubusercontent.com/u/33464174?s=40&40&v=4"
+          },
+          {
+            "username": "Blitz54",
+            "avatar": "https://avatars.githubusercontent.com/u/7105377?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "author": "cloudflare",
+        "name": "security-audit-skill",
+        "fullName": "cloudflare/security-audit-skill",
+        "url": "https://github.com/cloudflare/security-audit-skill",
+        "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+        "language": "JavaScript",
+        "languageColor": "#f1e05a",
+        "starsToday": 0,
+        "totalStars": 86127,
+        "forks": 6229,
+        "builtBy": [
+          {
+            "username": "literally-dan",
+            "avatar": "https://avatars.githubusercontent.com/u/9935415?s=40&40&v=4"
+          },
+          {
+            "username": "CooperSheroy",
+            "avatar": "https://avatars.githubusercontent.com/u/59650384?s=40&40&v=4"
+          },
+          {
+            "username": "kennysarnoski-jarvis",
+            "avatar": "https://avatars.githubusercontent.com/u/228360615?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "author": "koala73",
+        "name": "worldmonitor",
+        "fullName": "koala73/worldmonitor",
+        "url": "https://github.com/koala73/worldmonitor",
+        "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+        "language": "TypeScript",
+        "languageColor": "#3178c6",
+        "starsToday": 0,
+        "totalStars": 93407,
+        "forks": 14879,
+        "builtBy": [
+          {
+            "username": "koala73",
+            "avatar": "https://avatars.githubusercontent.com/u/996596?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "cursoragent",
+            "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&40&v=4"
+          },
+          {
+            "username": "SebastienMelki",
+            "avatar": "https://avatars.githubusercontent.com/u/5787993?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "author": "CopilotKit",
+        "name": "OpenBot",
+        "fullName": "CopilotKit/OpenBot",
+        "url": "https://github.com/CopilotKit/OpenBot",
+        "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+        "language": "TypeScript",
+        "languageColor": "#3178c6",
+        "starsToday": 0,
+        "totalStars": 15450,
+        "forks": 2217,
+        "builtBy": [
+          {
+            "username": "davidmckayv",
+            "avatar": "https://avatars.githubusercontent.com/u/1574202?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "guidovizoso",
+            "avatar": "https://avatars.githubusercontent.com/u/27702539?s=40&40&v=4"
+          },
+          {
+            "username": "kevin9327",
+            "avatar": "https://avatars.githubusercontent.com/u/5299031?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "author": "NousResearch",
+        "name": "hermes-agent",
+        "fullName": "NousResearch/hermes-agent",
+        "url": "https://github.com/NousResearch/hermes-agent",
+        "description": "The agent that grows with you",
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "starsToday": 0,
+        "totalStars": 271024,
+        "forks": 62156,
+        "builtBy": [
+          {
+            "username": "teknium1",
+            "avatar": "https://avatars.githubusercontent.com/u/127238744?s=40&40&v=4"
+          },
+          {
+            "username": "kshitijk4poor",
+            "avatar": "https://avatars.githubusercontent.com/u/82637225?s=40&40&v=4"
+          },
+          {
+            "username": "OutThisLife",
+            "avatar": "https://avatars.githubusercontent.com/u/770929?s=40&40&v=4"
+          },
+          {
+            "username": "c2h5oh",
+            "avatar": "https://avatars.githubusercontent.com/u/446070?s=40&40&v=4"
+          },
+          {
+            "username": "BearHuddleston",
+            "avatar": "https://avatars.githubusercontent.com/u/196404565?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "author": "DietrichGebert",
+        "name": "ponytail",
+        "fullName": "DietrichGebert/ponytail",
+        "url": "https://github.com/DietrichGebert/ponytail",
+        "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+        "language": "JavaScript",
+        "languageColor": "#f1e05a",
+        "starsToday": 0,
+        "totalStars": 210338,
+        "forks": 12582,
+        "builtBy": [
+          {
+            "username": "DietrichGebert",
+            "avatar": "https://avatars.githubusercontent.com/u/137048761?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "ousamabenyounes",
+            "avatar": "https://avatars.githubusercontent.com/u/2910651?s=40&40&v=4"
+          },
+          {
+            "username": "Lakshya77089",
+            "avatar": "https://avatars.githubusercontent.com/u/169168095?s=40&40&v=4"
+          },
+          {
+            "username": "dhedhialy",
+            "avatar": "https://avatars.githubusercontent.com/u/91044156?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 11,
+        "author": "weave-os",
+        "name": "router",
+        "fullName": "weave-os/router",
+        "url": "https://github.com/weave-os/router",
+        "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+        "language": "Go",
+        "languageColor": "#00ADD8",
+        "starsToday": 0,
+        "totalStars": 6229,
+        "forks": 504,
+        "builtBy": [
+          {
+            "username": "steventohme",
+            "avatar": "https://avatars.githubusercontent.com/u/56594084?s=40&40&v=4"
+          },
+          {
+            "username": "aminsamir45",
+            "avatar": "https://avatars.githubusercontent.com/u/115834029?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "weave-router",
+            "avatar": "https://avatars.githubusercontent.com/u/316744942?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 12,
+        "author": "twobirdsfly",
+        "name": "Hentai-Park",
+        "fullName": "twobirdsfly/Hentai-Park",
+        "url": "https://github.com/twobirdsfly/Hentai-Park",
+        "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+        "language": "TypeScript",
+        "languageColor": "#3178c6",
+        "starsToday": 0,
+        "totalStars": 9647,
+        "forks": 1223,
+        "builtBy": [
+          {
+            "username": "twobirdsfly",
+            "avatar": "https://avatars.githubusercontent.com/u/96719161?s=40&40&v=4"
+          },
+          {
+            "username": "wym572",
+            "avatar": "https://avatars.githubusercontent.com/u/3462704?s=40&40&v=4"
+          },
+          {
+            "username": "rangerTao",
+            "avatar": "https://avatars.githubusercontent.com/u/980101?s=40&40&v=4"
+          },
+          {
+            "username": "dclindev",
+            "avatar": "https://avatars.githubusercontent.com/u/273524347?s=40&40&v=4"
+          }
+        ]
+      }
+    ]
+  },
+  "productHunt": null,
+  "hackerNews": null
+}

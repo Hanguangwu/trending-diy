@@ -1,0 +1,446 @@
+{
+  "date": "2026-12-14",
+  "updatedAt": "2026-12-14T20:19:08.281Z",
+  "github": {
+    "updatedAt": "2026-12-14T20:19:06.855Z",
+    "repos": [
+      {
+        "rank": 1,
+        "author": "heygen-com",
+        "name": "hyperframes",
+        "fullName": "heygen-com/hyperframes",
+        "url": "https://github.com/heygen-com/hyperframes",
+        "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+        "language": "TypeScript",
+        "languageColor": "#3178c6",
+        "starsToday": 0,
+        "totalStars": 103821,
+        "forks": 9874,
+        "builtBy": [
+          {
+            "username": "miguel-heygen",
+            "avatar": "https://avatars.githubusercontent.com/u/229591595?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "vanceingalls",
+            "avatar": "https://avatars.githubusercontent.com/u/337856?s=40&40&v=4"
+          },
+          {
+            "username": "jrusso1020",
+            "avatar": "https://avatars.githubusercontent.com/u/7664106?s=40&40&v=4"
+          },
+          {
+            "username": "ukimsanov",
+            "avatar": "https://avatars.githubusercontent.com/u/165517112?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "author": "mksglu",
+        "name": "context-mode",
+        "fullName": "mksglu/context-mode",
+        "url": "https://github.com/mksglu/context-mode",
+        "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "language": "JavaScript",
+        "languageColor": "#f1e05a",
+        "starsToday": 0,
+        "totalStars": 40189,
+        "forks": 2728,
+        "builtBy": [
+          {
+            "username": "mksglu",
+            "avatar": "https://avatars.githubusercontent.com/u/6067714?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "ipedro",
+            "avatar": "https://avatars.githubusercontent.com/u/380338?s=40&40&v=4"
+          },
+          {
+            "username": "ousamabenyounes",
+            "avatar": "https://avatars.githubusercontent.com/u/2910651?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "author": "abhinavxd",
+        "name": "libredesk",
+        "fullName": "abhinavxd/libredesk",
+        "url": "https://github.com/abhinavxd/libredesk",
+        "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+        "language": "Go",
+        "languageColor": "#00ADD8",
+        "starsToday": 0,
+        "totalStars": 4861,
+        "forks": 668,
+        "builtBy": [
+          {
+            "username": "abhinavxd",
+            "avatar": "https://avatars.githubusercontent.com/u/48166553?s=40&40&v=4"
+          },
+          {
+            "username": "csr4422",
+            "avatar": "https://avatars.githubusercontent.com/u/95222913?s=40&40&v=4"
+          },
+          {
+            "username": "jleroy",
+            "avatar": "https://avatars.githubusercontent.com/u/671734?s=40&40&v=4"
+          },
+          {
+            "username": "Gumbraise",
+            "avatar": "https://avatars.githubusercontent.com/u/34947108?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "author": "horizon-rust",
+        "name": "horizon",
+        "fullName": "horizon-rust/horizon",
+        "url": "https://github.com/horizon-rust/horizon",
+        "description": "Minecraft 26.3 rewritten in Rust.",
+        "language": "Rust",
+        "languageColor": "#dea584",
+        "starsToday": 0,
+        "totalStars": 12733,
+        "forks": 2487,
+        "builtBy": [
+          {
+            "username": "ludovic111",
+            "avatar": "https://avatars.githubusercontent.com/u/136255825?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "rdbtCVS",
+            "avatar": "https://avatars.githubusercontent.com/u/87152661?s=40&40&v=4"
+          },
+          {
+            "username": "kacpherek",
+            "avatar": "https://avatars.githubusercontent.com/u/54669067?s=40&40&v=4"
+          },
+          {
+            "username": "codex",
+            "avatar": "https://avatars.githubusercontent.com/u/267193182?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "author": "openai",
+        "name": "skills",
+        "fullName": "openai/skills",
+        "url": "https://github.com/openai/skills",
+        "description": "Skills Catalog for Codex",
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "starsToday": 0,
+        "totalStars": 29794,
+        "forks": 2200,
+        "builtBy": [
+          {
+            "username": "dkundel-openai",
+            "avatar": "https://avatars.githubusercontent.com/u/200841172?s=40&40&v=4"
+          },
+          {
+            "username": "gverma-openai",
+            "avatar": "https://avatars.githubusercontent.com/u/235382312?s=40&40&v=4"
+          },
+          {
+            "username": "vb-openai",
+            "avatar": "https://avatars.githubusercontent.com/u/250380837?s=40&40&v=4"
+          },
+          {
+            "username": "ae-openai",
+            "avatar": "https://avatars.githubusercontent.com/u/173195103?s=40&40&v=4"
+          },
+          {
+            "username": "quuu",
+            "avatar": "https://avatars.githubusercontent.com/u/32676955?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "author": "Alishahryar1",
+        "name": "free-claude-code",
+        "fullName": "Alishahryar1/free-claude-code",
+        "url": "https://github.com/Alishahryar1/free-claude-code",
+        "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "starsToday": 0,
+        "totalStars": 79915,
+        "forks": 12425,
+        "builtBy": [
+          {
+            "username": "Alishahryar1",
+            "avatar": "https://avatars.githubusercontent.com/u/20476625?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "cursoragent",
+            "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&40&v=4"
+          },
+          {
+            "username": "Tanishq-1",
+            "avatar": "https://avatars.githubusercontent.com/u/49880456?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "author": "twobirdsfly",
+        "name": "Hentai-Park",
+        "fullName": "twobirdsfly/Hentai-Park",
+        "url": "https://github.com/twobirdsfly/Hentai-Park",
+        "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+        "language": "TypeScript",
+        "languageColor": "#3178c6",
+        "starsToday": 0,
+        "totalStars": 14811,
+        "forks": 1792,
+        "builtBy": [
+          {
+            "username": "twobirdsfly",
+            "avatar": "https://avatars.githubusercontent.com/u/96719161?s=40&40&v=4"
+          },
+          {
+            "username": "1395490241lhj-code",
+            "avatar": "https://avatars.githubusercontent.com/u/241889220?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "wym572",
+            "avatar": "https://avatars.githubusercontent.com/u/3462704?s=40&40&v=4"
+          },
+          {
+            "username": "rangerTao",
+            "avatar": "https://avatars.githubusercontent.com/u/980101?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "author": "AlexsJones",
+        "name": "llmfit",
+        "fullName": "AlexsJones/llmfit",
+        "url": "https://github.com/AlexsJones/llmfit",
+        "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+        "language": "Rust",
+        "languageColor": "#dea584",
+        "starsToday": 0,
+        "totalStars": 40689,
+        "forks": 2910,
+        "builtBy": [
+          {
+            "username": "AlexsJones",
+            "avatar": "https://avatars.githubusercontent.com/u/1235925?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "three-foxes-in-a-trenchcoat",
+            "avatar": "https://avatars.githubusercontent.com/u/261414774?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "author": "KeygraphHQ",
+        "name": "shannon",
+        "fullName": "KeygraphHQ/shannon",
+        "url": "https://github.com/KeygraphHQ/shannon",
+        "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+        "language": "TypeScript",
+        "languageColor": "#3178c6",
+        "starsToday": 0,
+        "totalStars": 53980,
+        "forks": 6606,
+        "builtBy": [
+          {
+            "username": "ajmallesh",
+            "avatar": "https://avatars.githubusercontent.com/u/178829317?s=40&40&v=4"
+          },
+          {
+            "username": "ezl-keygraph",
+            "avatar": "https://avatars.githubusercontent.com/u/252853768?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "keygraphVarun",
+            "avatar": "https://avatars.githubusercontent.com/u/182007681?s=40&40&v=4"
+          },
+          {
+            "username": "george-keygraph",
+            "avatar": "https://avatars.githubusercontent.com/u/244620289?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "author": "NousResearch",
+        "name": "hermes-agent",
+        "fullName": "NousResearch/hermes-agent",
+        "url": "https://github.com/NousResearch/hermes-agent",
+        "description": "The agent that grows with you",
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "starsToday": 0,
+        "totalStars": 272214,
+        "forks": 62487,
+        "builtBy": [
+          {
+            "username": "teknium1",
+            "avatar": "https://avatars.githubusercontent.com/u/127238744?s=40&40&v=4"
+          },
+          {
+            "username": "kshitijk4poor",
+            "avatar": "https://avatars.githubusercontent.com/u/82637225?s=40&40&v=4"
+          },
+          {
+            "username": "OutThisLife",
+            "avatar": "https://avatars.githubusercontent.com/u/770929?s=40&40&v=4"
+          },
+          {
+            "username": "c2h5oh",
+            "avatar": "https://avatars.githubusercontent.com/u/446070?s=40&40&v=4"
+          },
+          {
+            "username": "BearHuddleston",
+            "avatar": "https://avatars.githubusercontent.com/u/196404565?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 11,
+        "author": "qbittorrent",
+        "name": "qBittorrent",
+        "fullName": "qbittorrent/qBittorrent",
+        "url": "https://github.com/qbittorrent/qBittorrent",
+        "description": "qBittorrent BitTorrent client",
+        "language": "C++",
+        "languageColor": "#f34b7d",
+        "starsToday": 0,
+        "totalStars": 42562,
+        "forks": 5141,
+        "builtBy": [
+          {
+            "username": "Chocobo1",
+            "avatar": "https://avatars.githubusercontent.com/u/9395168?s=40&40&v=4"
+          },
+          {
+            "username": "sledgehammer999",
+            "avatar": "https://avatars.githubusercontent.com/u/273315?s=40&40&v=4"
+          },
+          {
+            "username": "glassez",
+            "avatar": "https://avatars.githubusercontent.com/u/5063477?s=40&40&v=4"
+          },
+          {
+            "username": "Piccirello",
+            "avatar": "https://avatars.githubusercontent.com/u/8296030?s=40&40&v=4"
+          },
+          {
+            "username": "zeule",
+            "avatar": "https://avatars.githubusercontent.com/u/394621?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 12,
+        "author": "openai",
+        "name": "openai-cookbook",
+        "fullName": "openai/openai-cookbook",
+        "url": "https://github.com/openai/openai-cookbook",
+        "description": "Examples and guides for using the OpenAI API",
+        "language": "Jupyter Notebook",
+        "languageColor": "#DA5B0B",
+        "starsToday": 0,
+        "totalStars": 78064,
+        "forks": 13225,
+        "builtBy": [
+          {
+            "username": "ted-at-openai",
+            "avatar": "https://avatars.githubusercontent.com/u/95656834?s=40&40&v=4"
+          },
+          {
+            "username": "simonpfish",
+            "avatar": "https://avatars.githubusercontent.com/u/8716950?s=40&40&v=4"
+          },
+          {
+            "username": "colin-openai",
+            "avatar": "https://avatars.githubusercontent.com/u/119888926?s=40&40&v=4"
+          },
+          {
+            "username": "logankilpatrick",
+            "avatar": "https://avatars.githubusercontent.com/u/35577566?s=40&40&v=4"
+          },
+          {
+            "username": "kkahadze-oai",
+            "avatar": "https://avatars.githubusercontent.com/u/269039836?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 13,
+        "author": "Genymobile",
+        "name": "scrcpy",
+        "fullName": "Genymobile/scrcpy",
+        "url": "https://github.com/Genymobile/scrcpy",
+        "description": "Display and control your Android device",
+        "language": "C",
+        "languageColor": "#555555",
+        "starsToday": 0,
+        "totalStars": 157699,
+        "forks": 14481,
+        "builtBy": [
+          {
+            "username": "rom1v",
+            "avatar": "https://avatars.githubusercontent.com/u/543275?s=40&40&v=4"
+          },
+          {
+            "username": "yume-chan",
+            "avatar": "https://avatars.githubusercontent.com/u/1330321?s=40&40&v=4"
+          },
+          {
+            "username": "npes87184",
+            "avatar": "https://avatars.githubusercontent.com/u/5494432?s=40&40&v=4"
+          },
+          {
+            "username": "brunoais",
+            "avatar": "https://avatars.githubusercontent.com/u/639467?s=40&40&v=4"
+          },
+          {
+            "username": "DavidEide",
+            "avatar": "https://avatars.githubusercontent.com/u/209740551?s=40&40&v=4"
+          }
+        ]
+      }
+    ]
+  },
+  "productHunt": null,
+  "hackerNews": null
+}

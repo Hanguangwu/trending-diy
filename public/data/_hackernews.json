@@ -1,245 +1,245 @@
 {
-  "updatedAt": "2026-12-13T18:44:57.616Z",
+  "updatedAt": "2026-12-14T20:19:08.273Z",
   "stories": [
     {
       "rank": 1,
-      "title": "Apple's password reset is offline with error 503",
-      "url": "https://iforgot.apple.com/",
-      "score": 292,
-      "comments": 147,
-      "author": "sandebert"
+      "title": "Skydive",
+      "url": "https://openai.com/index/meet-skydive/",
+      "score": 372,
+      "comments": 326,
+      "author": "amima"
     },
     {
       "rank": 2,
-      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
-      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
-      "score": 182,
-      "comments": 92,
-      "author": "kotrys_bartas"
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "score": 1530,
+      "comments": 681,
+      "author": "dares2573"
     },
     {
       "rank": 3,
-      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-      "score": 122,
-      "comments": 23,
-      "author": "thepirateface"
-    },
-    {
-      "rank": 4,
-      "title": "First Steps on a New Server",
-      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
-      "score": 211,
-      "comments": 113,
-      "author": "dalvrosa"
-    },
-    {
-      "rank": 5,
-      "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
-      "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
-      "score": 174,
-      "comments": 68,
-      "author": "giuliomagnifico"
-    },
-    {
-      "rank": 6,
-      "title": "Ask HN: What are you optimistic about?",
-      "url": "https://news.ycombinator.com/item?id=50872798",
-      "score": 487,
-      "comments": 919,
-      "author": "joddystreet"
-    },
-    {
-      "rank": 7,
-      "title": "Disappearing White Christmas",
-      "url": "https://www.adriankrebs.ch/blog/white-christmas/",
-      "score": 289,
-      "comments": 159,
-      "author": "hubraumhugo"
-    },
-    {
-      "rank": 8,
-      "title": "Lap: A Lisp Assembly Program for x86-64",
-      "url": "http://funcall.blogspot.com/2026/12/lap-lisp-assembly-program.html",
-      "score": 35,
-      "comments": 5,
-      "author": "nemoniac"
-    },
-    {
-      "rank": 9,
-      "title": "Ask HN: Best Podcasts of 2026?",
-      "url": "https://news.ycombinator.com/item?id=50876124",
-      "score": 44,
-      "comments": 63,
-      "author": "adriancooney"
-    },
-    {
-      "rank": 10,
-      "title": "Rust Needs to Decentralize",
-      "url": "https://jyn.dev/rust-needs-to-decentralize/",
-      "score": 17,
-      "comments": 0,
-      "author": "emschwartz"
-    },
-    {
-      "rank": 11,
-      "title": "An FSK radio on a tiny open-source chip",
-      "url": "https://zerotoasiccourse.com/fsk-radio/",
-      "score": 10,
-      "comments": 0,
-      "author": "hasheddan"
-    },
-    {
-      "rank": 12,
-      "title": "Show HN: A mashup between array-oriented lang and Korean Hangul",
-      "url": "https://garo-lang.interjectedfuture.com/",
-      "score": 75,
-      "comments": 21,
-      "author": "iamwil"
-    },
-    {
-      "rank": 13,
-      "title": "I found re-used images in Alzheimer's papers",
-      "url": "https://science.caseyhandmer.com/alzheimers/",
-      "score": 666,
-      "comments": 302,
-      "author": "momentmaker"
-    },
-    {
-      "rank": 14,
-      "title": "The history–and pleasures–of traveling and reading",
-      "url": "https://lareviewofbooks.org/article/michel-chaouli-traveling-reading-europe-larb-quarterly-scene/",
-      "score": 23,
-      "comments": 5,
-      "author": "lermontov"
-    },
-    {
-      "rank": 15,
-      "title": "The extended Riemann hypothesis",
-      "url": "https://math.mit.edu/~drew/erh/",
-      "score": 450,
-      "comments": 262,
-      "author": "pelican0"
-    },
-    {
-      "rank": 16,
-      "title": "'The era of NDAs is over': Tech companies retrench under pressure",
-      "url": "https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006",
-      "score": 42,
-      "comments": 13,
-      "author": "JumpCrisscross"
-    },
-    {
-      "rank": 17,
-      "title": "Memory safe C and C++, checked at compile time",
-      "url": "https://safe-c-project.github.io/",
-      "score": 303,
-      "comments": 201,
-      "author": "rurban"
-    },
-    {
-      "rank": 18,
-      "title": "Cat Petting Simulator",
-      "url": "https://pet-the-cat.pages.dev/",
-      "score": 455,
-      "comments": 140,
-      "author": "cainxinth"
-    },
-    {
-      "rank": 19,
-      "title": "The abc conjecture [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-      "score": 603,
-      "comments": 564,
+      "title": "Gemini Agent",
+      "url": "https://gemini.google/overview/agent/",
+      "score": 198,
+      "comments": 109,
       "author": "asdfologist"
     },
     {
-      "rank": 20,
-      "title": "A patching playbook built from 500 merged fixes",
-      "url": "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/",
-      "score": 63,
-      "comments": 3,
-      "author": "mikemo88"
+      "rank": 4,
+      "title": "Permission received from Arm to keep running this site",
+      "url": "https://arm.jonpalmisc.com/?date=20261214",
+      "score": 400,
+      "comments": 53,
+      "author": "tech234a"
     },
     {
-      "rank": 21,
-      "title": "The CertiRocq Verified Compiler",
-      "url": "https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/",
-      "score": 62,
-      "comments": 3,
-      "author": "dverlaeckt80"
+      "rank": 5,
+      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+      "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+      "score": 133,
+      "comments": 14,
+      "author": "bhrlady"
     },
     {
-      "rank": 22,
-      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
-      "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
-      "score": 172,
-      "comments": 23,
-      "author": "flotwig"
+      "rank": 6,
+      "title": "No home",
+      "url": "https://ethanmarcotte.com/wrote/no-home/",
+      "score": 102,
+      "comments": 43,
+      "author": "mikhael"
     },
     {
-      "rank": 23,
-      "title": "Oxford Handbooks",
-      "url": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk",
+      "rank": 7,
+      "title": "I cut GTA Online loading times by 70% (2021)",
+      "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
+      "score": 110,
+      "comments": 34,
+      "author": "ohy"
+    },
+    {
+      "rank": 8,
+      "title": "Service Degradation on Microsoft 365",
+      "url": "https://status.cloud.microsoft/#2026-12-14",
+      "score": 201,
+      "comments": 90,
+      "author": "rmedaer"
+    },
+    {
+      "rank": 9,
+      "title": "Simulating iOS and Android",
+      "url": "https://peachsim.com/why",
+      "score": 44,
+      "comments": 4,
+      "author": "nwienert"
+    },
+    {
+      "rank": 10,
+      "title": "Show HN: Grad – open-source post-training stack for developers",
+      "url": "https://github.com/gradiated/grad",
+      "score": 78,
+      "comments": 11,
+      "author": "james_impliu"
+    },
+    {
+      "rank": 11,
+      "title": "HashiCorp HCP Terraform is still down after the weekend",
+      "url": "https://status.hashicorp.com",
+      "score": 421,
+      "comments": 270,
+      "author": "Atreiden"
+    },
+    {
+      "rank": 12,
+      "title": "Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets",
+      "url": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
       "score": 71,
-      "comments": 46,
-      "author": "vismit2000"
-    },
-    {
-      "rank": 24,
-      "title": "Installing PWA just became way easier",
-      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
-      "score": 285,
-      "comments": 151,
-      "author": "sandromaglione"
-    },
-    {
-      "rank": 25,
-      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-      "url": "https://github.com/McFredward/TableTop-Beamer",
-      "score": 385,
-      "comments": 81,
-      "author": "coconutrandom"
-    },
-    {
-      "rank": 26,
-      "title": "How Diplomats See the World",
-      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
-      "score": 850,
-      "comments": 201,
-      "author": "jdjxicndkso"
-    },
-    {
-      "rank": 27,
-      "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
-      "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
-      "score": 131,
-      "comments": 19,
+      "comments": 44,
       "author": "gmays"
     },
     {
+      "rank": 13,
+      "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+      "score": 418,
+      "comments": 177,
+      "author": "paulgdp"
+    },
+    {
+      "rank": 14,
+      "title": "Extra Posted Pay for Managing People vs. IC Roles by Experience: +11%, +8%, +42%",
+      "url": "https://jobs.mobiusengine.ai/research/manager-jobs",
+      "score": 24,
+      "comments": 21,
+      "author": "mobiusenginejob"
+    },
+    {
+      "rank": 15,
+      "title": "The Strange 18-Century Moral Panic over Reading Novels",
+      "url": "https://www.openculture.com/2026/12/when-a-reading-plague-swept-across-18th-century-europe.html",
+      "score": 37,
+      "comments": 25,
+      "author": "bookofjoe"
+    },
+    {
+      "rank": 16,
+      "title": "Generating Images Without Neural Networks: A Probabilistic Approach",
+      "url": "https://medium.com/@sofiane.beloucif.contact/generating-images-without-neural-networks-a-probabilistic-approach-3a4ed5771a69",
+      "score": 18,
+      "comments": 2,
+      "author": "relaxyoureloved"
+    },
+    {
+      "rank": 17,
+      "title": "GPUI Kit 1.0",
+      "url": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
+      "score": 133,
+      "comments": 32,
+      "author": "twoquestions"
+    },
+    {
+      "rank": 18,
+      "title": "Tell Congress: No ID Checks for Open Models",
+      "url": "https://osaidefense.org/campaigns/stop-the-trace-act/",
+      "score": 208,
+      "comments": 30,
+      "author": "bilsbie"
+    },
+    {
+      "rank": 19,
+      "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+      "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+      "score": 1512,
+      "comments": 235,
+      "author": "tadhglewis"
+    },
+    {
+      "rank": 20,
+      "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+      "url": "https://agentjam.com",
+      "score": 37,
+      "comments": 21,
+      "author": "4architmehta"
+    },
+    {
+      "rank": 21,
+      "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
+      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+      "score": 118,
+      "comments": 43,
+      "author": "adamisnotroman"
+    },
+    {
+      "rank": 22,
+      "title": "Force People to Form Models",
+      "url": "https://bugsingrass.substack.com/p/some-things-i-noticed-taing",
+      "score": 54,
+      "comments": 26,
+      "author": "surprisetalk"
+    },
+    {
+      "rank": 23,
+      "title": "3M open-weight models, and what's inside one",
+      "url": "https://ngrok.com/blog/open-weight-models",
+      "score": 31,
+      "comments": 10,
+      "author": "notfried"
+    },
+    {
+      "rank": 24,
+      "title": "Ask HN: How do you deal with AI anxiety?",
+      "url": "https://news.ycombinator.com/item?id=50890747",
+      "score": 417,
+      "comments": 517,
+      "author": "JacquesLRB"
+    },
+    {
+      "rank": 25,
+      "title": "An O(N) implicit representation for the Koch Snowflake",
+      "url": "https://www.mattkeeter.com/blog/2026-11-23-snowflake/",
+      "score": 55,
+      "comments": 2,
+      "author": "mkeeter"
+    },
+    {
+      "rank": 26,
+      "title": "Show HN: Pomar – Small, fast compiling, system programming language",
+      "url": "https://bbodi.github.io/pomarlang/",
+      "score": 41,
+      "comments": 54,
+      "author": "bbodi"
+    },
+    {
+      "rank": 27,
+      "title": "Recalculating How We Use WebAssembly",
+      "url": "https://sarah.dev/blog/recalculating-how-we-use-webassembly/",
+      "score": 69,
+      "comments": 37,
+      "author": "magoghm"
+    },
+    {
       "rank": 28,
-      "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
-      "url": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
-      "score": 56,
-      "comments": 0,
-      "author": "f00dball"
+      "title": "WSJ: How AI is impacting Math 55 at Harvard",
+      "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
+      "score": 52,
+      "comments": 48,
+      "author": "jeffhwang"
     },
     {
       "rank": 29,
-      "title": "A list of 300+ Android phones running iOS 16.7 to iOS 27",
-      "url": "https://hackios.appaiproxy.com/",
-      "score": 38,
-      "comments": 20,
-      "author": "pelcg"
+      "title": "Rails-formal: TLA+ models of concurrent designs in Ruby on Rails",
+      "url": "https://github.com/rafaelfranca/rails-formal",
+      "score": 45,
+      "comments": 19,
+      "author": "torutofu"
     },
     {
       "rank": 30,
-      "title": "Why JRR Tolkien never goes out of date",
-      "url": "https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date",
-      "score": 149,
-      "comments": 333,
-      "author": "andsoitis"
+      "title": "If Lisp and C made a super-baby",
+      "url": "https://x2c-lang.dev/",
+      "score": 88,
+      "comments": 86,
+      "author": "gwf"
     }
   ]
 }

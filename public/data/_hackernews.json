@@ -1,245 +1,237 @@
 {
-  "updatedAt": "2026-12-15T23:58:50.928Z",
+  "updatedAt": "2026-12-16T15:00:13.872Z",
   "stories": [
     {
       "rank": 1,
-      "title": "Researcher releases iOS zero-day after no response from Apple",
-      "url": "https://github.com/lostfnm/hotd0g",
-      "score": 1642,
-      "comments": 822,
-      "author": "edent"
+      "title": "Decoupling the Unix Dynamic Linker from the C Library",
+      "url": "https://arxiv.org/abs/2612.23815",
+      "score": 39,
+      "comments": 7,
+      "author": "mfrw"
     },
     {
       "rank": 2,
-      "title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
-      "url": "https://www.health100.com/phr_privacy_policy",
-      "score": 242,
-      "comments": 79,
-      "author": "sklargh"
+      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+      "url": "https://cloud-lab-lovis.vercel.app",
+      "score": 273,
+      "comments": 49,
+      "author": "Ericuka"
     },
     {
       "rank": 3,
-      "title": "OpenPilot 1.0",
-      "url": "https://blog.comma.ai/openpilot1.0/",
-      "score": 491,
-      "comments": 180,
-      "author": "aghuang"
+      "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+      "url": "https://blog.ui.com/article/introducing-unifi-remote",
+      "score": 92,
+      "comments": 36,
+      "author": "reimertz"
     },
     {
       "rank": 4,
-      "title": "Gemini Decision 2",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "score": 83,
-      "comments": 34,
-      "author": "ravenical"
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "score": 865,
+      "comments": 258,
+      "author": "zdw"
     },
     {
       "rank": 5,
-      "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
-      "url": "https://news.ycombinator.com/item?id=50905886",
-      "score": 75,
-      "comments": 32,
-      "author": "windsor"
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "score": 2366,
+      "comments": 1175,
+      "author": "edent"
     },
     {
       "rank": 6,
-      "title": "Ask HN: How do I stop getting dumber",
-      "url": "https://news.ycombinator.com/item?id=50906074",
-      "score": 538,
-      "comments": 395,
-      "author": "akapadia4"
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "score": 345,
+      "comments": 218,
+      "author": "notfried"
     },
     {
       "rank": 7,
-      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
-      "url": "https://github.com/rfgplk/fibmalloc",
-      "score": 133,
-      "comments": 32,
-      "author": "rfgplk"
+      "title": "Myths of Maths: The Golden Ratio",
+      "url": "https://plus.maths.org/myths-maths-golden-ratio",
+      "score": 116,
+      "comments": 29,
+      "author": "vismit2000"
     },
     {
       "rank": 8,
-      "title": "Go Contributions in the LLM Era",
-      "url": "https://go.dev/blog/llm-era",
-      "score": 292,
-      "comments": 95,
-      "author": "technics256"
+      "title": "OpenPilot 1.0",
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "score": 992,
+      "comments": 343,
+      "author": "aghuang"
     },
     {
       "rank": 9,
-      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "url": "https://jo3-l.dev/posts/chonky-sdk/",
-      "score": 153,
-      "comments": 94,
-      "author": "jo3_l"
+      "title": "Pwned Rewind: Your Data Breach History in Review",
+      "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+      "score": 59,
+      "comments": 19,
+      "author": "meysamazad"
     },
     {
       "rank": 10,
-      "title": "Historic England's Vanishing Archive",
-      "url": "https://www.sarsen.org/2026/09/historic-englands-photos-didnt-vanish.html",
-      "score": 29,
-      "comments": 0,
-      "author": "e5jh"
+      "title": "WD TrackFlex switches between conventional and shingled capacity levels",
+      "url": "https://www.blocksandfiles.com/disk/2026/12/08/wd-trackflex-switches-between-conventional-and-shingled-capacity-levels/5315256",
+      "score": 10,
+      "comments": 1,
+      "author": "rbanffy"
     },
     {
       "rank": 11,
-      "title": "Statement on Blacklight Findings",
-      "url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
-      "score": 32,
-      "comments": 4,
-      "author": "nradov"
-    },
-    {
-      "rank": 12,
-      "title": "ZRuby: A Ruby Implementation in Zig",
-      "url": "https://github.com/tenderlove/zruby",
-      "score": 185,
-      "comments": 32,
-      "author": "ksec"
+      "title": "Gemini Decision 2",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "score": 518,
+      "comments": 150,
+      "author": "ravenical"
     },
     {
       "rank": 13,
-      "title": "Ask HN: Are you using your co-workers vibecoded tools?",
-      "url": "https://news.ycombinator.com/item?id=50908326",
-      "score": 195,
-      "comments": 190,
-      "author": "ex-aws-dude"
+      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "url": "https://www.health100.com/phr_privacy_policy",
+      "score": 386,
+      "comments": 111,
+      "author": "sklargh"
     },
     {
       "rank": 14,
-      "title": "Ask HN: Is Hacker News getting slower?",
-      "url": "https://news.ycombinator.com/item?id=50910683",
-      "score": 156,
-      "comments": 85,
-      "author": "ijidak"
+      "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+      "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+      "score": 177,
+      "comments": 65,
+      "author": "vedanshbhartia"
     },
     {
       "rank": 15,
-      "title": "I found a bird in Gaussian primes",
-      "url": "https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/",
-      "score": 59,
+      "title": "Mapping my living room with a toy drone",
+      "url": "https://marlinski.org/2026/12/13/bumblebee-toy-drones-3d-mapping.html",
+      "score": 38,
       "comments": 8,
-      "author": "garyrob"
+      "author": "Marlinski"
     },
     {
       "rank": 16,
-      "title": "The Delian-Hyperborean Mythos (2023)",
-      "url": "https://storymaps.arcgis.com/stories/b946e7c8e0a94ba0b676168030527ea5",
-      "score": 8,
-      "comments": 0,
-      "author": "bryanrasmussen"
+      "title": "New Number Theory Results",
+      "url": "https://johncarlosbaez.wordpress.com/2026/12/13/new-number-theory-results/",
+      "score": 90,
+      "comments": 29,
+      "author": "mathgenius"
     },
     {
       "rank": 17,
-      "title": "Principles of Loop Engineering",
-      "url": "https://jonathannen.com/principles-of-loop-engineering/",
-      "score": 508,
-      "comments": 330,
-      "author": "goatley"
+      "title": "North Korea behind 83% of global crypto theft in 2026, report says",
+      "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+      "score": 185,
+      "comments": 119,
+      "author": "nephihaha"
     },
     {
       "rank": 18,
-      "title": "Cornell-born detector that sees atoms now on the market",
-      "url": "https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market",
-      "score": 30,
-      "comments": 7,
-      "author": "PaulHoule"
+      "title": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
+      "url": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
+      "score": 230,
+      "comments": 217,
+      "author": "haebom"
     },
     {
       "rank": 19,
-      "title": "Pwned Rewind",
-      "url": "https://rewind.haveibeenpwned.com/",
-      "score": 61,
-      "comments": 20,
-      "author": "weinzierl"
+      "title": "Why Do Animals Keep Evolving into Crabs? (2023)",
+      "url": "https://www.scientificamerican.com/article/why-do-animals-keep-evolving-into-crabs/",
+      "score": 18,
+      "comments": 10,
+      "author": "vinhnx"
     },
     {
       "rank": 20,
-      "title": "Why scientists can't recreate the sound of Stradivarius violins",
-      "url": "https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html",
-      "score": 61,
-      "comments": 108,
-      "author": "1659447091"
+      "title": "Want to avoid mosquito bites? Skip the beer and sleep alone",
+      "url": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/",
+      "score": 65,
+      "comments": 51,
+      "author": "jnord"
     },
     {
       "rank": 21,
-      "title": "This Weight Does Not Spark Joy",
-      "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
-      "score": 106,
-      "comments": 15,
-      "author": "hasheddan"
+      "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+      "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
+      "score": 161,
+      "comments": 103,
+      "author": "brandonb"
     },
     {
       "rank": 22,
-      "title": "Owl attacks persist outside Boston, despite capture of top suspect",
-      "url": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
-      "score": 129,
-      "comments": 93,
-      "author": "bookofjoe"
+      "title": "I figured out how to handle cell phones in my classroom",
+      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+      "score": 494,
+      "comments": 383,
+      "author": "SLHamlet"
     },
     {
       "rank": 23,
-      "title": "Sprites 2",
-      "url": "https://docs.fly.io/sprites/sprites-2/overview",
-      "score": 98,
-      "comments": 55,
-      "author": "tosh"
+      "title": "Al Leong, 'Most Killed Man in Hollywood,' Dies at 74",
+      "url": "https://www.usatoday.com/story/entertainment/movies/2026/12/12/al-leong-lethal-weapon-death/93209494007/",
+      "score": 108,
+      "comments": 19,
+      "author": "canucker2016"
     },
     {
       "rank": 24,
-      "title": "Windows testing 2 new sub system NtBasic and TrustedApp",
-      "url": "https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/",
-      "score": 53,
-      "comments": 35,
-      "author": "unknownhad"
+      "title": "OpenAI's Jalapeño posts up to 17x Vera Rubin's efficiency in agentic test",
+      "url": "https://mlq.ai/news/openais-jalapeno-posts-up-to-17x-vera-rubins-efficiency-in-agentic-test/",
+      "score": 8,
+      "comments": 1,
+      "author": "deepvibrations"
     },
     {
       "rank": 25,
-      "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
-      "url": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
-      "score": 167,
-      "comments": 68,
-      "author": "1659447091"
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "score": 989,
+      "comments": 328,
+      "author": "blueSky1989"
     },
     {
       "rank": 26,
-      "title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
-      "url": "https://github.com/cleett/amda",
-      "score": 64,
-      "comments": 12,
-      "author": "cleett"
+      "title": "Way faster lossless compression with LLMs",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "score": 167,
+      "comments": 87,
+      "author": "fzliu"
     },
     {
       "rank": 27,
-      "title": "Browser in the Agent API",
-      "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
-      "score": 86,
-      "comments": 53,
-      "author": "gmays"
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "score": 482,
+      "comments": 170,
+      "author": "technics256"
     },
     {
       "rank": 28,
-      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
-      "url": "https://arxiv.org/abs/2612.19018",
-      "score": 52,
-      "comments": 3,
-      "author": "donk8r"
+      "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+      "url": "https://sparkyniner.github.io/undertone/",
+      "score": 97,
+      "comments": 17,
+      "author": "1sairajbalaji"
     },
     {
       "rank": 29,
-      "title": "Kyber – An OSS in-database reactivity engine for live queries in Postgres",
-      "url": "https://kybersql.com/whitepaper",
-      "score": 50,
-      "comments": 16,
-      "author": "colinmcd"
+      "title": "AI was cheap until we couldn't work without it",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "score": 332,
+      "comments": 375,
+      "author": "syntheticheart"
     },
     {
       "rank": 30,
-      "title": "ChatGPT: Chat, Work and Codex now share usage limits",
-      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-      "score": 137,
-      "comments": 92,
-      "author": "polyrand"
+      "title": "A one-instruction set computer (OISC)",
+      "url": "https://en.wikipedia.org/wiki/One-instruction_set_computer",
+      "score": 46,
+      "comments": 5,
+      "author": "andrewstuart"
     }
   ]
 }

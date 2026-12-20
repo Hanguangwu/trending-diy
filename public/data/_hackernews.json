@@ -1,245 +1,245 @@
 {
-  "updatedAt": "2026-12-19T09:49:29.572Z",
+  "updatedAt": "2026-12-20T09:52:26.208Z",
   "stories": [
     {
       "rank": 1,
-      "title": "Anna's Archive Torrent Swarm Triage",
-      "url": "https://project-elyx.github.io/ATor/",
-      "score": 1138,
-      "comments": 311,
-      "author": "rendx"
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "score": 95,
+      "comments": 12,
+      "author": "colinmcd"
     },
     {
       "rank": 2,
-      "title": "Muse Glimmer 1.5",
-      "url": "https://dev.meta.ai/models/muse-glimmer",
-      "score": 532,
-      "comments": 167,
-      "author": "giancarlostoro"
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "score": 388,
+      "comments": 160,
+      "author": "ethicsNotFound"
     },
     {
       "rank": 3,
-      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
-      "score": 227,
-      "comments": 130,
-      "author": "cwaffles"
+      "title": "The reconstructed Simula 1986 standard is now available",
+      "url": "https://news.ycombinator.com/item?id=50929628",
+      "score": 63,
+      "comments": 0,
+      "author": "Rochus"
     },
     {
       "rank": 4,
-      "title": "Gemini Helium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "score": 692,
-      "comments": 570,
-      "author": "_hmj"
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "score": 1464,
+      "comments": 463,
+      "author": "f6v"
     },
     {
       "rank": 5,
-      "title": "GTA VI Now Playable at 30 FPS on Linux",
-      "url": "https://portwatch-vi.xyz/",
-      "score": 412,
-      "comments": 375,
-      "author": "notfried"
-    },
-    {
-      "rank": 6,
-      "title": "Ask HN: How can one help improve open models?",
-      "url": "https://news.ycombinator.com/item?id=50960937",
-      "score": 231,
-      "comments": 74,
-      "author": "qwertyforce"
-    },
-    {
-      "rank": 7,
-      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
-      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
-      "score": 270,
-      "comments": 102,
-      "author": "MadrasThorn"
-    },
-    {
-      "rank": 8,
-      "title": "Making Firecracker Deterministic",
-      "url": "https://trigger.dev/blog/deterministic-firecracker-vms",
-      "score": 32,
-      "comments": 2,
-      "author": "infiniteregrets"
-    },
-    {
-      "rank": 9,
-      "title": "New versions of CockroachDB are going to be closed source",
-      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
-      "score": 351,
-      "comments": 211,
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "score": 259,
+      "comments": 215,
       "author": "aghuang"
     },
     {
+      "rank": 6,
+      "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
+      "url": "https://github.com/jordanful/supergif",
+      "score": 13,
+      "comments": 2,
+      "author": "jordanf"
+    },
+    {
+      "rank": 7,
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "score": 764,
+      "comments": 356,
+      "author": "lukasschwab"
+    },
+    {
+      "rank": 8,
+      "title": "What code looks like when you're blind",
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "score": 366,
+      "comments": 42,
+      "author": "mwcampbell"
+    },
+    {
+      "rank": 9,
+      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+      "score": 331,
+      "comments": 166,
+      "author": "thunderbong"
+    },
+    {
       "rank": 10,
-      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-      "url": "https://github.com/V3sr/chonk.cpp",
-      "score": 301,
-      "comments": 93,
-      "author": "V3sr"
+      "title": "AMD's Venice SoC: Navigating the Data Canals",
+      "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+      "score": 59,
+      "comments": 11,
+      "author": "zdw"
     },
     {
       "rank": 11,
-      "title": "Anthropic's Rattle Language",
-      "url": "https://github.com/anthropics/rattle",
-      "score": 660,
-      "comments": 381,
-      "author": "guybedo"
+      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "url": "https://github.com/gianklug/esp-dect",
+      "score": 83,
+      "comments": 23,
+      "author": "coderion"
     },
     {
       "rank": 12,
-      "title": "Expanding our safeguards on AI research",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "score": 516,
-      "comments": 539,
-      "author": "surprisetalk"
+      "title": "City Wikis could make the internet kinda fun again",
+      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+      "score": 279,
+      "comments": 95,
+      "author": "cookmeplox"
     },
     {
       "rank": 13,
-      "title": "Gitlab.com now supports post-quantum SSH keys",
-      "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
-      "score": 72,
-      "comments": 7,
-      "author": "kuahyeow"
+      "title": "Replicas halved p99 for my vector search; shards didn't",
+      "url": "https://philipychen.com/writing/replicate-vs-shard/",
+      "score": 14,
+      "comments": 1,
+      "author": "philipchen32"
     },
     {
       "rank": 14,
-      "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
-      "url": "https://opendingo.com/research/2026-11-popular-websites",
-      "score": 256,
-      "comments": 126,
-      "author": "ravipatib"
+      "title": "Notes from atop the A.I. summit",
+      "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+      "score": 278,
+      "comments": 161,
+      "author": "jashkenas"
     },
     {
       "rank": 15,
-      "title": "1970s Houseplants",
-      "url": "https://www.goretro.com/2015/09/its-jungle-in-there-invasion-of-1970s.html",
-      "score": 75,
-      "comments": 22,
-      "author": "techteach00"
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "score": 2424,
+      "comments": 819,
+      "author": "fauigerzigerk"
     },
     {
       "rank": 16,
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "score": 465,
-      "comments": 113,
-      "author": "modulovalue"
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "score": 361,
+      "comments": 330,
+      "author": "taubek"
     },
     {
       "rank": 17,
-      "title": "Bongo Cat",
-      "url": "https://bongo.cat/",
-      "score": 284,
-      "comments": 48,
-      "author": "colejohnson66"
+      "title": "FLAME: Modified LAME MP3 encoder",
+      "url": "https://github.com/marcoarment/flame",
+      "score": 192,
+      "comments": 81,
+      "author": "josephduffy"
     },
     {
       "rank": 18,
-      "title": "The Microverdi Is Europe's Tiny (and Cheap) Answer to the Slate Truck",
-      "url": "https://insideevs.com/news/818868/microverdi-microlino-suv-official-specs-price/",
-      "score": 31,
-      "comments": 24,
-      "author": "NaOH"
+      "title": "Evan Czaplicki: Dragging SQL into the '90s [video]",
+      "url": "https://www.youtube.com/watch?v=O9XRIgwDbMw",
+      "score": 38,
+      "comments": 2,
+      "author": "surprisetalk"
     },
     {
       "rank": 19,
-      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
-      "url": "https://github.com/emberian/swarmholler",
-      "score": 296,
-      "comments": 21,
-      "author": "rendx"
+      "title": "5k chariots: the largest chariot battle ever fought",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
+      "score": 32,
+      "comments": 19,
+      "author": "redwood"
     },
     {
       "rank": 20,
-      "title": "PureDarwin 2026.12: A Fresh Start",
-      "url": "https://puredarwin.org/news/PureDarwin-2026-12-A-Fresh-Start.html",
-      "score": 4,
-      "comments": 0,
-      "author": "nateb2022"
+      "title": "Claudnt: A chatbot that refuses every request",
+      "url": "https://www.daniellitt.com/research-preview/",
+      "score": 295,
+      "comments": 56,
+      "author": "brian-bfz"
     },
     {
       "rank": 21,
-      "title": "Show HN: ML News – Hacker News for machine learning related content",
-      "url": "https://mlnews.fyi/",
-      "score": 7,
-      "comments": 0,
-      "author": "FailMore"
+      "title": "Brilliant computer chip Diné weaving",
+      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+      "score": 166,
+      "comments": 19,
+      "author": "todsacerdoti"
     },
     {
       "rank": 22,
-      "title": "The Missing IBM Slides",
-      "url": "https://mylesmarino.com/posts/ibm",
-      "score": 11,
-      "comments": 1,
-      "author": "tjwds"
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "url": "https://github.com/the-shop/mitnc",
+      "score": 1900,
+      "comments": 448,
+      "author": "grej"
     },
     {
       "rank": 23,
-      "title": "GPT‑Live‑1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-      "score": 440,
-      "comments": 199,
-      "author": "ilkkao"
+      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+      "score": 100,
+      "comments": 8,
+      "author": "embedding-shape"
     },
     {
       "rank": 24,
-      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
-      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
-      "score": 211,
-      "comments": 42,
-      "author": "xnx"
+      "title": "ADHD Simulator",
+      "url": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
+      "score": 293,
+      "comments": 170,
+      "author": "chakintosh"
     },
     {
       "rank": 25,
-      "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
-      "url": "https://arxiv.org/abs/2612.28930",
-      "score": 85,
-      "comments": 7,
-      "author": "Betelbuddy"
+      "title": "Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs",
+      "url": "https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133",
+      "score": 46,
+      "comments": 21,
+      "author": "bookofjoe"
     },
     {
       "rank": 26,
-      "title": "Discord: Enabling Project Phoenix",
-      "url": "http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/",
-      "score": 16,
-      "comments": 17,
-      "author": "aadishv"
+      "title": "The idea was so cool I just had to try it",
+      "url": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
+      "score": 93,
+      "comments": 14,
+      "author": "surprisetalk"
     },
     {
       "rank": 27,
-      "title": "Ultrasonic Investigations in Shopping Centres (2024)",
-      "url": "https://www.windytan.com/2024/06/ultrasonic-investigations-in-shopping.html",
-      "score": 69,
-      "comments": 15,
-      "author": "_Microft"
+      "title": "The Icing Problem",
+      "url": "https://icinganalysis.github.io/the-icing-problem.html",
+      "score": 11,
+      "comments": 0,
+      "author": "pombo"
     },
     {
       "rank": 28,
-      "title": "Paper Simulation for Robotics",
-      "url": "https://github.com/leanmcp/papersolver",
-      "score": 21,
-      "comments": 5,
-      "author": "dheerajmp"
+      "title": "Digital Watercolors Postcards",
+      "url": "https://postcards.olup.me/windward-point",
+      "score": 117,
+      "comments": 10,
+      "author": "olup"
     },
     {
       "rank": 29,
-      "title": "The Future of Libjpeg-Turbo",
-      "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
-      "score": 292,
-      "comments": 127,
-      "author": "Y-bar"
+      "title": "I Reverse-Engineered My TV Remote Just to Change the Color of an RGB Lamp",
+      "url": "https://orazioscicolone.it/posts/2026-12-14-sony-remote-refit/",
+      "score": 43,
+      "comments": 5,
+      "author": "skiwithuge"
     },
     {
       "rank": 30,
-      "title": "Computing an inverse modulo a power of two",
-      "url": "https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/",
-      "score": 56,
-      "comments": 14,
-      "author": "g0xA52A2A"
+      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+      "url": "https://news.ycombinator.com/item?id=50968901",
+      "score": 673,
+      "comments": 119,
+      "author": "neya"
     }
   ]
 }

@@ -1,0 +1,356 @@
+{
+  "date": "2026-12-27",
+  "updatedAt": "2026-12-27T10:55:26.397Z",
+  "github": {
+    "updatedAt": "2026-12-27T10:55:23.635Z",
+    "repos": [
+      {
+        "rank": 1,
+        "author": "Thysrael",
+        "name": "Horizon",
+        "fullName": "Thysrael/Horizon",
+        "url": "https://github.com/Thysrael/Horizon",
+        "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "starsToday": 0,
+        "totalStars": 20223,
+        "forks": 2768,
+        "builtBy": [
+          {
+            "username": "Thysrael",
+            "avatar": "https://avatars.githubusercontent.com/u/72613958?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "rudycelekli",
+            "avatar": "https://avatars.githubusercontent.com/u/47457359?s=40&40&v=4"
+          },
+          {
+            "username": "SanderYaz",
+            "avatar": "https://avatars.githubusercontent.com/u/23101420?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "author": "0x0funky",
+        "name": "agent-sprite-forge",
+        "fullName": "0x0funky/agent-sprite-forge",
+        "url": "https://github.com/0x0funky/agent-sprite-forge",
+        "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "starsToday": 0,
+        "totalStars": 8424,
+        "forks": 793,
+        "builtBy": [
+          {
+            "username": "0x0funky",
+            "avatar": "https://avatars.githubusercontent.com/u/148287731?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "author": "Panniantong",
+        "name": "Agent-Reach",
+        "fullName": "Panniantong/Agent-Reach",
+        "url": "https://github.com/Panniantong/Agent-Reach",
+        "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "starsToday": 0,
+        "totalStars": 125679,
+        "forks": 11396,
+        "builtBy": [
+          {
+            "username": "Panniantong",
+            "avatar": "https://avatars.githubusercontent.com/u/73925474?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "LohseZSai",
+            "avatar": "https://avatars.githubusercontent.com/u/116092574?s=40&40&v=4"
+          },
+          {
+            "username": "remote-controlled-man",
+            "avatar": "https://avatars.githubusercontent.com/u/134844631?s=40&40&v=4"
+          },
+          {
+            "username": "nyxst4ck",
+            "avatar": "https://avatars.githubusercontent.com/u/289980115?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "author": "sergebulaev",
+        "name": "linkedin-skills",
+        "fullName": "sergebulaev/linkedin-skills",
+        "url": "https://github.com/sergebulaev/linkedin-skills",
+        "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "starsToday": 0,
+        "totalStars": 7554,
+        "forks": 1129,
+        "builtBy": [
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "sergebulaev",
+            "avatar": "https://avatars.githubusercontent.com/u/241980?s=40&40&v=4"
+          },
+          {
+            "username": "Prasadkurapati",
+            "avatar": "https://avatars.githubusercontent.com/u/183766227?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "author": "google",
+        "name": "or-tools",
+        "fullName": "google/or-tools",
+        "url": "https://github.com/google/or-tools",
+        "description": "Google's Operations Research tools:",
+        "language": "C++",
+        "languageColor": "#f34b7d",
+        "starsToday": 0,
+        "totalStars": 15634,
+        "forks": 2711,
+        "builtBy": [
+          {
+            "username": "Mizux",
+            "avatar": "https://avatars.githubusercontent.com/u/4030234?s=40&40&v=4"
+          },
+          {
+            "username": "lperron",
+            "avatar": "https://avatars.githubusercontent.com/u/11073005?s=40&40&v=4"
+          },
+          {
+            "username": "gchatelet",
+            "avatar": "https://avatars.githubusercontent.com/u/149665?s=40&40&v=4"
+          },
+          {
+            "username": "sgatto",
+            "avatar": "https://avatars.githubusercontent.com/u/1061569?s=40&40&v=4"
+          },
+          {
+            "username": "furnon",
+            "avatar": "https://avatars.githubusercontent.com/u/11072082?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "author": "opendatalab",
+        "name": "MinerU",
+        "fullName": "opendatalab/MinerU",
+        "url": "https://github.com/opendatalab/MinerU",
+        "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "starsToday": 0,
+        "totalStars": 86695,
+        "forks": 7085,
+        "builtBy": [
+          {
+            "username": "myhloli",
+            "avatar": "https://avatars.githubusercontent.com/u/11393164?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "Sidney233",
+            "avatar": "https://avatars.githubusercontent.com/u/54933042?s=40&40&v=4"
+          },
+          {
+            "username": "dt-yy",
+            "avatar": "https://avatars.githubusercontent.com/u/102640628?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "author": "google-gemini",
+        "name": "demolab",
+        "fullName": "google-gemini/demolab",
+        "url": "https://github.com/google-gemini/demolab",
+        "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+        "language": "JavaScript",
+        "languageColor": "#f1e05a",
+        "starsToday": 0,
+        "totalStars": 10987,
+        "forks": 679,
+        "builtBy": [
+          {
+            "username": "philschmid",
+            "avatar": "https://avatars.githubusercontent.com/u/32632186?s=40&40&v=4"
+          },
+          {
+            "username": "genevieve-h",
+            "avatar": "https://avatars.githubusercontent.com/u/352363009?s=40&40&v=4"
+          },
+          {
+            "username": "bebechien",
+            "avatar": "https://avatars.githubusercontent.com/u/19182598?s=40&40&v=4"
+          },
+          {
+            "username": "ASCCJR",
+            "avatar": "https://avatars.githubusercontent.com/u/191003133?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "author": "openai",
+        "name": "whisper",
+        "fullName": "openai/whisper",
+        "url": "https://github.com/openai/whisper",
+        "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "starsToday": 0,
+        "totalStars": 115864,
+        "forks": 14079,
+        "builtBy": [
+          {
+            "username": "jongwook",
+            "avatar": "https://avatars.githubusercontent.com/u/266841?s=40&40&v=4"
+          },
+          {
+            "username": "cclauss",
+            "avatar": "https://avatars.githubusercontent.com/u/3709715?s=40&40&v=4"
+          },
+          {
+            "username": "ryanheise",
+            "avatar": "https://avatars.githubusercontent.com/u/19899190?s=40&40&v=4"
+          },
+          {
+            "username": "petterreinholdtsen",
+            "avatar": "https://avatars.githubusercontent.com/u/731031?s=40&40&v=4"
+          },
+          {
+            "username": "HennerM",
+            "avatar": "https://avatars.githubusercontent.com/u/1714412?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "author": "HeyPuter",
+        "name": "everything",
+        "fullName": "HeyPuter/everything",
+        "url": "https://github.com/HeyPuter/everything",
+        "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+        "language": "JavaScript",
+        "languageColor": "#f1e05a",
+        "starsToday": 0,
+        "totalStars": 12920,
+        "forks": 1378,
+        "builtBy": [
+          {
+            "username": "jelveh",
+            "avatar": "https://avatars.githubusercontent.com/u/1715019?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "Salazareo",
+            "avatar": "https://avatars.githubusercontent.com/u/25314977?s=40&40&v=4"
+          },
+          {
+            "username": "tokg-venv",
+            "avatar": "https://avatars.githubusercontent.com/u/233973883?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "author": "lusor-ai",
+        "name": "lusor",
+        "fullName": "lusor-ai/lusor",
+        "url": "https://github.com/lusor-ai/lusor",
+        "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+        "language": "TypeScript",
+        "languageColor": "#3178c6",
+        "starsToday": 0,
+        "totalStars": 1267,
+        "forks": 211,
+        "builtBy": [
+          {
+            "username": "jethlo",
+            "avatar": "https://avatars.githubusercontent.com/u/52013198?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "alyssamascarinas023-collab",
+            "avatar": "https://avatars.githubusercontent.com/u/351383319?s=40&40&v=4"
+          },
+          {
+            "username": "GtaV121VatG",
+            "avatar": "https://avatars.githubusercontent.com/u/218415577?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 11,
+        "author": "NVIDIA",
+        "name": "warp",
+        "fullName": "NVIDIA/warp",
+        "url": "https://github.com/NVIDIA/warp",
+        "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "starsToday": 0,
+        "totalStars": 7723,
+        "forks": 804,
+        "builtBy": [
+          {
+            "username": "shi-eric",
+            "avatar": "https://avatars.githubusercontent.com/u/97630937?s=40&40&v=4"
+          },
+          {
+            "username": "mmacklin",
+            "avatar": "https://avatars.githubusercontent.com/u/1754088?s=40&40&v=4"
+          },
+          {
+            "username": "christophercrouzet",
+            "avatar": "https://avatars.githubusercontent.com/u/1691255?s=40&40&v=4"
+          },
+          {
+            "username": "actions-user",
+            "avatar": "https://avatars.githubusercontent.com/u/65916846?s=40&40&v=4"
+          },
+          {
+            "username": "c0d1f1ed",
+            "avatar": "https://avatars.githubusercontent.com/u/1659707?s=40&40&v=4"
+          }
+        ]
+      }
+    ]
+  },
+  "productHunt": null,
+  "hackerNews": null
+}

@@ -1,245 +1,245 @@
 {
-  "updatedAt": "2026-12-28T12:44:46.375Z",
+  "updatedAt": "2026-12-29T11:56:36.234Z",
   "stories": [
     {
       "rank": 1,
-      "title": "I'm Exhausted",
-      "url": "https://news.ycombinator.com/item?id=51083345",
-      "score": 957,
-      "comments": 384,
-      "author": "eayurt"
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "score": 33,
+      "comments": 7,
+      "author": "g0xA52A2A"
     },
     {
       "rank": 2,
-      "title": "Writing Leads to Thinking",
-      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
-      "score": 506,
-      "comments": 116,
-      "author": "pavel_lishin"
+      "title": "Those times the US military tried to shoot down the planet Venus",
+      "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+      "score": 30,
+      "comments": 2,
+      "author": "vincengomes"
     },
     {
       "rank": 3,
-      "title": "I Give Up on Games",
-      "url": "https://ivysly.com/blog/i-give-up-on-games",
-      "score": 173,
-      "comments": 150,
-      "author": "Fraterkes"
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "score": 760,
+      "comments": 557,
+      "author": "matthieu_bl"
     },
     {
       "rank": 4,
-      "title": "M4 Max on Linux: up to 2.8× the battery life",
-      "url": "https://axxzywastaken.github.io/aurora-feed/",
-      "score": 578,
-      "comments": 295,
-      "author": "cwaffles"
+      "title": "OpenRouter for Uncensored Models",
+      "url": "https://openuncensored.com",
+      "score": 401,
+      "comments": 139,
+      "author": "mmh0000"
     },
     {
       "rank": 5,
-      "title": "Joining Thinking Machines",
-      "url": "https://www.andyrdt.com/posts/joining-thinking-machines",
-      "score": 76,
-      "comments": 21,
-      "author": "gwgundersen"
+      "title": "The Mind of a DeepSeek Engineer",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "score": 683,
+      "comments": 315,
+      "author": "airhangerf15"
     },
     {
       "rank": 6,
-      "title": "NetHack 5.0.1",
-      "url": "https://www.nethack.org/common/index.html",
-      "score": 50,
-      "comments": 8,
-      "author": "paraiuspau"
+      "title": "Claymation with Three.js",
+      "url": "https://github.com/fournarin/claymation",
+      "score": 873,
+      "comments": 148,
+      "author": "_doctor_love"
     },
     {
       "rank": 7,
-      "title": "University of Arizona Systems Down After Cybersecurity Incident",
-      "url": "https://it.arizona.edu/incident",
-      "score": 128,
-      "comments": 10,
-      "author": "ircompute"
+      "title": "What will enter the public domain in 2027?",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "score": 492,
+      "comments": 162,
+      "author": "ChrisArchitect"
     },
     {
       "rank": 8,
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "score": 1730,
-      "comments": 485,
-      "author": "stefan_"
+      "title": "Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",
+      "url": "https://iamtechartist.com/medical-imaging/",
+      "score": 42,
+      "comments": 11,
+      "author": "Diraan"
     },
     {
       "rank": 9,
-      "title": "Insecure RSA Keys in China's Passport-Issuing Certificates",
-      "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
-      "score": 41,
-      "comments": 1,
-      "author": "hannob"
+      "title": "Humane",
+      "url": "https://www.yanirnulman.com/humane",
+      "score": 251,
+      "comments": 92,
+      "author": "jxmorris12"
     },
     {
       "rank": 10,
-      "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
-      "score": 49,
-      "comments": 6,
-      "author": "agos"
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "score": 21,
+      "comments": 0,
+      "author": "frabjoused"
     },
     {
       "rank": 11,
-      "title": "U.S. Has Launched Military Strike on Cuba",
-      "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-      "score": 439,
-      "comments": 387,
-      "author": "illidan1000"
-    },
-    {
-      "rank": 12,
-      "title": "Ask HN: What are you building in your Christmas holidays?",
-      "url": "https://news.ycombinator.com/item?id=51080177",
-      "score": 154,
-      "comments": 393,
-      "author": "cookiengineer"
-    },
-    {
-      "rank": 13,
-      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-      "url": "https://status.ansible.community",
-      "score": 173,
-      "comments": 68,
+      "title": "Major breach of Ansible's official registry",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "score": 592,
+      "comments": 162,
       "author": "geerlingguy"
     },
     {
+      "rank": 12,
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "score": 254,
+      "comments": 50,
+      "author": "WaluigiBSOD"
+    },
+    {
+      "rank": 13,
+      "title": "Show HN: gpucc – An experimental fully GPU-based C compiler",
+      "url": "https://github.com/kklemon/gpucc",
+      "score": 72,
+      "comments": 29,
+      "author": "kklemon"
+    },
+    {
       "rank": 14,
-      "title": "Playing Chess with Astra and Fable",
-      "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
-      "score": 96,
-      "comments": 42,
-      "author": "NigelTufnel"
+      "title": "Time to DeClaude",
+      "url": "https://de-claude.net/",
+      "score": 1790,
+      "comments": 427,
+      "author": "hdjY28"
     },
     {
       "rank": 15,
-      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "url": "http://chunkofcoal.com/posts/gpu-json/",
-      "score": 599,
-      "comments": 103,
-      "author": "matthewmatthew"
+      "title": "Sinclair's Mysterious Japanese Laptop",
+      "url": "https://nemanjatrifunovic.substack.com/p/sinclairs-mysterious-japanese-laptop",
+      "score": 31,
+      "comments": 2,
+      "author": "rbanffy"
     },
     {
       "rank": 16,
-      "title": "A 3.7B-year-old continental core in Botswana is rewriting plate tectonics",
-      "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
-      "score": 48,
-      "comments": 5,
-      "author": "jethronethro"
+      "title": "Gratitude in the Time of Private Equity",
+      "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
+      "score": 89,
+      "comments": 27,
+      "author": "zdw"
     },
     {
       "rank": 17,
-      "title": "AI in 2050: Three obsessions and a utopia",
-      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-      "score": 151,
-      "comments": 93,
-      "author": "andsoitis"
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "score": 995,
+      "comments": 337,
+      "author": "prototo3"
     },
     {
       "rank": 18,
-      "title": "Exploring CPU Caches",
-      "url": "https://david.alvarezrosa.com/posts/exploring-cpu-caches/",
-      "score": 15,
-      "comments": 1,
-      "author": "dalvrosa"
+      "title": "ESPC386: An ESP32-Powered PC Emulator",
+      "url": "https://unixism.net/2026/12/espc386-an-esp32-powered-pc-emulator/",
+      "score": 38,
+      "comments": 9,
+      "author": "shuss"
     },
     {
       "rank": 19,
-      "title": "FM Radio Cartridge for Game Boy",
-      "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
-      "score": 115,
-      "comments": 10,
-      "author": "mindracer"
+      "title": "Milk and Cookies: An Abstract Algebra",
+      "url": "https://xorvoid.com/milk_and_cookies.html",
+      "score": 49,
+      "comments": 3,
+      "author": "oersted"
     },
     {
       "rank": 20,
-      "title": "Fsend – Computer-to-computer file transfer",
-      "url": "https://github.com/polius/fsend",
-      "score": 3,
-      "comments": 0,
-      "author": "rickcarlino"
+      "title": "NetBSD: The operating system that refuses to retire",
+      "url": "https://yespress.io/netbsd",
+      "score": 105,
+      "comments": 58,
+      "author": "jaypatelani"
     },
     {
       "rank": 21,
-      "title": "New Collision Attacks on SHA-512",
-      "url": "https://eprint.iacr.org/2026/3595",
-      "score": 628,
-      "comments": 189,
-      "author": "quantumauditlab"
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "score": 856,
+      "comments": 386,
+      "author": "LawnGnome"
     },
     {
       "rank": 22,
-      "title": "Pulling up the ladder, locking down the future",
-      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "score": 1532,
-      "comments": 635,
-      "author": "joshstrange"
+      "title": "rm -rf /usr (2011)",
+      "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+      "score": 107,
+      "comments": 45,
+      "author": "frostbyte64"
     },
     {
       "rank": 23,
-      "title": "My Little Software Factory",
-      "url": "https://obryant.dev/p/little-software-factory/",
-      "score": 107,
-      "comments": 47,
-      "author": "jacobobryant"
+      "title": "Mosquito biting preferences at a large music festival",
+      "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
+      "score": 207,
+      "comments": 112,
+      "author": "bookofjoe"
     },
     {
       "rank": 24,
-      "title": "Using Codex for echolocation on a Pixel 8",
-      "url": "https://corlin.io/echo-orbit",
-      "score": 12,
-      "comments": 0,
-      "author": "keithgroves"
+      "title": "Lockfree Programming: A Mental Model",
+      "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+      "score": 159,
+      "comments": 38,
+      "author": "ibobev"
     },
     {
       "rank": 25,
-      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-      "url": "https://tinyapps.org/",
-      "score": 399,
-      "comments": 81,
-      "author": "_mpn_"
+      "title": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta",
+      "url": "https://github.com/JacksonDam/32Silicon",
+      "score": 36,
+      "comments": 7,
+      "author": "Diraan"
     },
     {
       "rank": 26,
-      "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
-      "url": "https://arxiv.org/abs/2612.32252",
-      "score": 127,
-      "comments": 57,
-      "author": "kakedadaba"
+      "title": "Weight-loss drugs could slow ageing process, say scientists",
+      "url": "https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists",
+      "score": 18,
+      "comments": 3,
+      "author": "giuliomagnifico"
     },
     {
       "rank": 27,
-      "title": "Everything I know about arithmetic tensor geometry",
-      "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
-      "score": 187,
-      "comments": 47,
-      "author": "u1hcw9nx"
+      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "url": "https://facebookresearch.github.io/DeFormer/",
+      "score": 53,
+      "comments": 17,
+      "author": "ChrisArchitect"
     },
     {
       "rank": 28,
-      "title": "My Most Ambitious Christmas Present Runs on a 13-Year-Old Kindle",
-      "url": "https://fabian-kuebler.com/posts/ambitious-christmas-present/",
-      "score": 35,
-      "comments": 12,
-      "author": "FabianCarbonara"
+      "title": "Inference Cooperative",
+      "url": "https://inference.coop/",
+      "score": 98,
+      "comments": 13,
+      "author": "jruohonen"
     },
     {
       "rank": 29,
-      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
-      "url": "https://echo.ls/smb1-ace/",
-      "score": 93,
-      "comments": 29,
-      "author": "maplet"
+      "title": "QBasically",
+      "url": "https://www.qbasically.com/",
+      "score": 273,
+      "comments": 101,
+      "author": "mysterydip"
     },
     {
       "rank": 30,
-      "title": "Model_Citizens: 40th Chaos Communication Congress",
-      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
-      "score": 280,
-      "comments": 131,
-      "author": "sebastian_z"
+      "title": "DOS64SMP – x86-64 DOS Extender",
+      "url": "https://github.com/TheWhiteAmbit/dos64smp",
+      "score": 76,
+      "comments": 5,
+      "author": "userbinator"
     }
   ]
 }

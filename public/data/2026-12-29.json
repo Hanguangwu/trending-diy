@@ -1,0 +1,360 @@
+{
+  "date": "2026-12-29",
+  "updatedAt": "2026-12-29T11:56:36.243Z",
+  "github": {
+    "updatedAt": "2026-12-29T11:56:33.841Z",
+    "repos": [
+      {
+        "rank": 1,
+        "author": "0x0funky",
+        "name": "agent-sprite-forge",
+        "fullName": "0x0funky/agent-sprite-forge",
+        "url": "https://github.com/0x0funky/agent-sprite-forge",
+        "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "starsToday": 0,
+        "totalStars": 12005,
+        "forks": 995,
+        "builtBy": [
+          {
+            "username": "0x0funky",
+            "avatar": "https://avatars.githubusercontent.com/u/148287731?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "author": "BitterSecurity",
+        "name": "Decepticon",
+        "fullName": "BitterSecurity/Decepticon",
+        "url": "https://github.com/BitterSecurity/Decepticon",
+        "description": "Autonomous Hacking Agent for Red Team",
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "starsToday": 0,
+        "totalStars": 29258,
+        "forks": 5166,
+        "builtBy": [
+          {
+            "username": "PurpleCHOIms",
+            "avatar": "https://avatars.githubusercontent.com/u/31537001?s=40&40&v=4"
+          },
+          {
+            "username": "NetVar1337",
+            "avatar": "https://avatars.githubusercontent.com/u/89574102?s=40&40&v=4"
+          },
+          {
+            "username": "cursoragent",
+            "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "author": "Thysrael",
+        "name": "Horizon",
+        "fullName": "Thysrael/Horizon",
+        "url": "https://github.com/Thysrael/Horizon",
+        "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "starsToday": 0,
+        "totalStars": 23269,
+        "forks": 3026,
+        "builtBy": [
+          {
+            "username": "Thysrael",
+            "avatar": "https://avatars.githubusercontent.com/u/72613958?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "rudycelekli",
+            "avatar": "https://avatars.githubusercontent.com/u/47457359?s=40&40&v=4"
+          },
+          {
+            "username": "AdithyanandanArun",
+            "avatar": "https://avatars.githubusercontent.com/u/224833376?s=40&40&v=4"
+          },
+          {
+            "username": "arjunbattula17",
+            "avatar": "https://avatars.githubusercontent.com/u/294200613?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "author": "thisnick",
+        "name": "agent-wechat",
+        "fullName": "thisnick/agent-wechat",
+        "url": "https://github.com/thisnick/agent-wechat",
+        "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+        "language": "Rust",
+        "languageColor": "#dea584",
+        "starsToday": 0,
+        "totalStars": 4715,
+        "forks": 2002,
+        "builtBy": [
+          {
+            "username": "thisnick",
+            "avatar": "https://avatars.githubusercontent.com/u/11659178?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "teest114514",
+            "avatar": "https://avatars.githubusercontent.com/u/229419000?s=40&40&v=4"
+          },
+          {
+            "username": "muzi-xiaoren",
+            "avatar": "https://avatars.githubusercontent.com/u/106290465?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "author": "shinyobjectz",
+        "name": "raea",
+        "fullName": "shinyobjectz/raea",
+        "url": "https://github.com/shinyobjectz/raea",
+        "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+        "language": "TypeScript",
+        "languageColor": "#3178c6",
+        "starsToday": 0,
+        "totalStars": 7066,
+        "forks": 565,
+        "builtBy": [
+          {
+            "username": "shinyobjectz",
+            "avatar": "https://avatars.githubusercontent.com/u/198368214?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "Sarverott",
+            "avatar": "https://avatars.githubusercontent.com/u/29676193?s=40&40&v=4"
+          },
+          {
+            "username": "JimGHTB12",
+            "avatar": "https://avatars.githubusercontent.com/u/292991971?s=40&40&v=4"
+          },
+          {
+            "username": "SirSicard",
+            "avatar": "https://avatars.githubusercontent.com/u/69670970?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "author": "infiniflow",
+        "name": "ragflow",
+        "fullName": "infiniflow/ragflow",
+        "url": "https://github.com/infiniflow/ragflow",
+        "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+        "language": "Go",
+        "languageColor": "#00ADD8",
+        "starsToday": 0,
+        "totalStars": 96384,
+        "forks": 11824,
+        "builtBy": [
+          {
+            "username": "cike8899",
+            "avatar": "https://avatars.githubusercontent.com/u/8089971?s=40&40&v=4"
+          },
+          {
+            "username": "KevinHuSh",
+            "avatar": "https://avatars.githubusercontent.com/u/12318111?s=40&40&v=4"
+          },
+          {
+            "username": "JinHai-CN",
+            "avatar": "https://avatars.githubusercontent.com/u/33142505?s=40&40&v=4"
+          },
+          {
+            "username": "chanx88",
+            "avatar": "https://avatars.githubusercontent.com/u/20180003?s=40&40&v=4"
+          },
+          {
+            "username": "wangq8",
+            "avatar": "https://avatars.githubusercontent.com/u/15903574?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "author": "Panniantong",
+        "name": "Agent-Reach",
+        "fullName": "Panniantong/Agent-Reach",
+        "url": "https://github.com/Panniantong/Agent-Reach",
+        "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "starsToday": 0,
+        "totalStars": 129540,
+        "forks": 11646,
+        "builtBy": [
+          {
+            "username": "Panniantong",
+            "avatar": "https://avatars.githubusercontent.com/u/73925474?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "LohseZSai",
+            "avatar": "https://avatars.githubusercontent.com/u/116092574?s=40&40&v=4"
+          },
+          {
+            "username": "remote-controlled-man",
+            "avatar": "https://avatars.githubusercontent.com/u/134844631?s=40&40&v=4"
+          },
+          {
+            "username": "nyxst4ck",
+            "avatar": "https://avatars.githubusercontent.com/u/289980115?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "author": "mattpocock",
+        "name": "skills",
+        "fullName": "mattpocock/skills",
+        "url": "https://github.com/mattpocock/skills",
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "languageColor": "#89e051",
+        "starsToday": 0,
+        "totalStars": 360037,
+        "forks": 30481,
+        "builtBy": [
+          {
+            "username": "mattpocock",
+            "avatar": "https://avatars.githubusercontent.com/u/28293365?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "joelhooks",
+            "avatar": "https://avatars.githubusercontent.com/u/86834?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "author": "pbakaus",
+        "name": "impeccable",
+        "fullName": "pbakaus/impeccable",
+        "url": "https://github.com/pbakaus/impeccable",
+        "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+        "language": "Rust",
+        "languageColor": "#dea584",
+        "starsToday": 0,
+        "totalStars": 132475,
+        "forks": 8127,
+        "builtBy": [
+          {
+            "username": "pbakaus",
+            "avatar": "https://avatars.githubusercontent.com/u/43004?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "abdulwahabone",
+            "avatar": "https://avatars.githubusercontent.com/u/32850166?s=40&40&v=4"
+          },
+          {
+            "username": "cursoragent",
+            "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "author": "HeyPuter",
+        "name": "everything",
+        "fullName": "HeyPuter/everything",
+        "url": "https://github.com/HeyPuter/everything",
+        "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+        "language": "JavaScript",
+        "languageColor": "#f1e05a",
+        "starsToday": 0,
+        "totalStars": 16420,
+        "forks": 1628,
+        "builtBy": [
+          {
+            "username": "jelveh",
+            "avatar": "https://avatars.githubusercontent.com/u/1715019?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "Salazareo",
+            "avatar": "https://avatars.githubusercontent.com/u/25314977?s=40&40&v=4"
+          },
+          {
+            "username": "tokg-venv",
+            "avatar": "https://avatars.githubusercontent.com/u/233973883?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 11,
+        "author": "NousResearch",
+        "name": "hermes-agent",
+        "fullName": "NousResearch/hermes-agent",
+        "url": "https://github.com/NousResearch/hermes-agent",
+        "description": "The agent that grows with you",
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "starsToday": 0,
+        "totalStars": 277152,
+        "forks": 63749,
+        "builtBy": [
+          {
+            "username": "teknium1",
+            "avatar": "https://avatars.githubusercontent.com/u/127238744?s=40&40&v=4"
+          },
+          {
+            "username": "kshitijk4poor",
+            "avatar": "https://avatars.githubusercontent.com/u/82637225?s=40&40&v=4"
+          },
+          {
+            "username": "OutThisLife",
+            "avatar": "https://avatars.githubusercontent.com/u/770929?s=40&40&v=4"
+          },
+          {
+            "username": "c2h5oh",
+            "avatar": "https://avatars.githubusercontent.com/u/446070?s=40&40&v=4"
+          },
+          {
+            "username": "BearHuddleston",
+            "avatar": "https://avatars.githubusercontent.com/u/196404565?s=40&40&v=4"
+          }
+        ]
+      }
+    ]
+  },
+  "productHunt": null,
+  "hackerNews": null
+}

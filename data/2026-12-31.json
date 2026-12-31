@@ -1,0 +1,368 @@
+{
+  "date": "2026-12-31",
+  "updatedAt": "2026-12-31T11:51:33.721Z",
+  "github": {
+    "updatedAt": "2026-12-31T11:51:30.384Z",
+    "repos": [
+      {
+        "rank": 1,
+        "author": "0x0funky",
+        "name": "agent-sprite-forge",
+        "fullName": "0x0funky/agent-sprite-forge",
+        "url": "https://github.com/0x0funky/agent-sprite-forge",
+        "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "starsToday": 0,
+        "totalStars": 15484,
+        "forks": 1246,
+        "builtBy": [
+          {
+            "username": "0x0funky",
+            "avatar": "https://avatars.githubusercontent.com/u/148287731?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "hwl668",
+            "avatar": "https://avatars.githubusercontent.com/u/219405606?s=40&40&v=4"
+          },
+          {
+            "username": "freespace8",
+            "avatar": "https://avatars.githubusercontent.com/u/4084411?s=40&40&v=4"
+          },
+          {
+            "username": "rudycelekli",
+            "avatar": "https://avatars.githubusercontent.com/u/47457359?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "author": "mattpocock",
+        "name": "skills",
+        "fullName": "mattpocock/skills",
+        "url": "https://github.com/mattpocock/skills",
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "languageColor": "#89e051",
+        "starsToday": 0,
+        "totalStars": 363068,
+        "forks": 30693,
+        "builtBy": [
+          {
+            "username": "mattpocock",
+            "avatar": "https://avatars.githubusercontent.com/u/28293365?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "joelhooks",
+            "avatar": "https://avatars.githubusercontent.com/u/86834?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "author": "KeygraphHQ",
+        "name": "shannon",
+        "fullName": "KeygraphHQ/shannon",
+        "url": "https://github.com/KeygraphHQ/shannon",
+        "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+        "language": "TypeScript",
+        "languageColor": "#3178c6",
+        "starsToday": 0,
+        "totalStars": 55758,
+        "forks": 6589,
+        "builtBy": [
+          {
+            "username": "ajmallesh",
+            "avatar": "https://avatars.githubusercontent.com/u/178829317?s=40&40&v=4"
+          },
+          {
+            "username": "ezl-keygraph",
+            "avatar": "https://avatars.githubusercontent.com/u/252853768?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "keygraphVarun",
+            "avatar": "https://avatars.githubusercontent.com/u/182007681?s=40&40&v=4"
+          },
+          {
+            "username": "george-keygraph",
+            "avatar": "https://avatars.githubusercontent.com/u/244620289?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "author": "opendatalab",
+        "name": "MinerU",
+        "fullName": "opendatalab/MinerU",
+        "url": "https://github.com/opendatalab/MinerU",
+        "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "starsToday": 0,
+        "totalStars": 90213,
+        "forks": 7248,
+        "builtBy": [
+          {
+            "username": "myhloli",
+            "avatar": "https://avatars.githubusercontent.com/u/11393164?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "Sidney233",
+            "avatar": "https://avatars.githubusercontent.com/u/54933042?s=40&40&v=4"
+          },
+          {
+            "username": "dt-yy",
+            "avatar": "https://avatars.githubusercontent.com/u/102640628?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "author": "soxoj",
+        "name": "maigret",
+        "fullName": "soxoj/maigret",
+        "url": "https://github.com/soxoj/maigret",
+        "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "starsToday": 0,
+        "totalStars": 42598,
+        "forks": 3554,
+        "builtBy": [
+          {
+            "username": "soxoj",
+            "avatar": "https://avatars.githubusercontent.com/u/31013580?s=40&40&v=4"
+          },
+          {
+            "username": "kustermariocoding",
+            "avatar": "https://avatars.githubusercontent.com/u/99247491?s=40&40&v=4"
+          },
+          {
+            "username": "GeneralTony007",
+            "avatar": "https://avatars.githubusercontent.com/u/144252170?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "author": "firecrawl",
+        "name": "firecrawl",
+        "fullName": "firecrawl/firecrawl",
+        "url": "https://github.com/firecrawl/firecrawl",
+        "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+        "language": "TypeScript",
+        "languageColor": "#3178c6",
+        "starsToday": 0,
+        "totalStars": 226902,
+        "forks": 11826,
+        "builtBy": [
+          {
+            "username": "mogery",
+            "avatar": "https://avatars.githubusercontent.com/u/66118807?s=40&40&v=4"
+          },
+          {
+            "username": "nickscamara",
+            "avatar": "https://avatars.githubusercontent.com/u/20311743?s=40&40&v=4"
+          },
+          {
+            "username": "rafaelsideguide",
+            "avatar": "https://avatars.githubusercontent.com/u/150964962?s=40&40&v=4"
+          },
+          {
+            "username": "abimaelmartell",
+            "avatar": "https://avatars.githubusercontent.com/u/1450169?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "author": "shinyobjectz",
+        "name": "raea",
+        "fullName": "shinyobjectz/raea",
+        "url": "https://github.com/shinyobjectz/raea",
+        "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+        "language": "TypeScript",
+        "languageColor": "#3178c6",
+        "starsToday": 0,
+        "totalStars": 8967,
+        "forks": 657,
+        "builtBy": [
+          {
+            "username": "shinyobjectz",
+            "avatar": "https://avatars.githubusercontent.com/u/198368214?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "Sarverott",
+            "avatar": "https://avatars.githubusercontent.com/u/29676193?s=40&40&v=4"
+          },
+          {
+            "username": "JimGHTB12",
+            "avatar": "https://avatars.githubusercontent.com/u/292991971?s=40&40&v=4"
+          },
+          {
+            "username": "SirSicard",
+            "avatar": "https://avatars.githubusercontent.com/u/69670970?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "author": "hatchet-dev",
+        "name": "hatchet",
+        "fullName": "hatchet-dev/hatchet",
+        "url": "https://github.com/hatchet-dev/hatchet",
+        "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+        "language": "Go",
+        "languageColor": "#00ADD8",
+        "starsToday": 0,
+        "totalStars": 8595,
+        "forks": 588,
+        "builtBy": [
+          {
+            "username": "abelanger5",
+            "avatar": "https://avatars.githubusercontent.com/u/25448214?s=40&40&v=4"
+          },
+          {
+            "username": "mrkaye97",
+            "avatar": "https://avatars.githubusercontent.com/u/44219491?s=40&40&v=4"
+          },
+          {
+            "username": "grutt",
+            "avatar": "https://avatars.githubusercontent.com/u/17765478?s=40&40&v=4"
+          },
+          {
+            "username": "mnafees",
+            "avatar": "https://avatars.githubusercontent.com/u/1763885?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "author": "bytedance",
+        "name": "deer-flow",
+        "fullName": "bytedance/deer-flow",
+        "url": "https://github.com/bytedance/deer-flow",
+        "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "starsToday": 0,
+        "totalStars": 88011,
+        "forks": 12616,
+        "builtBy": [
+          {
+            "username": "WillemJiang",
+            "avatar": "https://avatars.githubusercontent.com/u/219644?s=40&40&v=4"
+          },
+          {
+            "username": "MagicCube",
+            "avatar": "https://avatars.githubusercontent.com/u/1003147?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "hetaoBackend",
+            "avatar": "https://avatars.githubusercontent.com/u/45447813?s=40&40&v=4"
+          },
+          {
+            "username": "henry-byted",
+            "avatar": "https://avatars.githubusercontent.com/u/209858577?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "author": "physicsdolphin",
+        "name": "nv-uefi-unlocker",
+        "fullName": "physicsdolphin/nv-uefi-unlocker",
+        "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+        "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+        "language": "Rust",
+        "languageColor": "#dea584",
+        "starsToday": 0,
+        "totalStars": 6889,
+        "forks": 499,
+        "builtBy": [
+          {
+            "username": "physicsdolphin",
+            "avatar": "https://avatars.githubusercontent.com/u/93106514?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "Catnip202X",
+            "avatar": "https://avatars.githubusercontent.com/u/35616917?s=40&40&v=4"
+          },
+          {
+            "username": "steppergg",
+            "avatar": "https://avatars.githubusercontent.com/u/182636351?s=40&40&v=4"
+          },
+          {
+            "username": "forgottenlab",
+            "avatar": "https://avatars.githubusercontent.com/u/185898027?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 11,
+        "author": "OpenBMB",
+        "name": "MiniCPM-o",
+        "fullName": "OpenBMB/MiniCPM-o",
+        "url": "https://github.com/OpenBMB/MiniCPM-o",
+        "description": "See, listen, and speak while thinking and acting.",
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "starsToday": 0,
+        "totalStars": 27849,
+        "forks": 2186,
+        "builtBy": [
+          {
+            "username": "yiranyyu",
+            "avatar": "https://avatars.githubusercontent.com/u/28106858?s=40&40&v=4"
+          },
+          {
+            "username": "tc-mb",
+            "avatar": "https://avatars.githubusercontent.com/u/157115220?s=40&40&v=4"
+          },
+          {
+            "username": "iceflame89",
+            "avatar": "https://avatars.githubusercontent.com/u/5380770?s=40&40&v=4"
+          },
+          {
+            "username": "yaoyuanTHU",
+            "avatar": "https://avatars.githubusercontent.com/u/19372848?s=40&40&v=4"
+          },
+          {
+            "username": "YuzaChongyi",
+            "avatar": "https://avatars.githubusercontent.com/u/18023954?s=40&40&v=4"
+          }
+        ]
+      }
+    ]
+  },
+  "productHunt": null,
+  "hackerNews": null
+}

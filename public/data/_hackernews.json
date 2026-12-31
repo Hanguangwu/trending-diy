@@ -1,245 +1,245 @@
 {
-  "updatedAt": "2026-12-30T11:29:37.046Z",
+  "updatedAt": "2026-12-31T11:51:33.713Z",
   "stories": [
     {
       "rank": 1,
-      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-      "url": "https://news.ycombinator.com/item?id=51090202",
-      "score": 322,
-      "comments": 230,
-      "author": "amarlearning"
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "score": 387,
+      "comments": 149,
+      "author": "jacquesm"
     },
     {
       "rank": 2,
-      "title": "Show HN: Websites that closed for the holidays for security reasons",
-      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-      "score": 32,
-      "comments": 13,
-      "author": "hubraumhugo"
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "score": 164,
+      "comments": 120,
+      "author": "vrganj"
     },
     {
       "rank": 3,
-      "title": "A 26-year-old glibc bug that gives you root without a password",
-      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "score": 1164,
-      "comments": 497,
-      "author": "MrFinch"
+      "title": "Tell HN: Happy New Year",
+      "url": "https://news.ycombinator.com/item?id=51130763",
+      "score": 112,
+      "comments": 40,
+      "author": "pranshuchittora"
     },
     {
       "rank": 4,
-      "title": "A fast, formally verified, and trustworthy Wasm compiler",
-      "url": "https://arxiv.org/abs/2612.42643",
-      "score": 73,
-      "comments": 23,
-      "author": "matt_d"
+      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+      "score": 65,
+      "comments": 10,
+      "author": "_ZeD_"
     },
     {
       "rank": 5,
-      "title": "Beating Neural Nets with Code",
-      "url": "https://trinkle23897.github.io/beating-neural-nets/",
-      "score": 135,
-      "comments": 54,
-      "author": "piyh"
+      "title": "Cryptographic Algorithm Transitions",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "score": 616,
+      "comments": 372,
+      "author": "jacobedawson"
     },
     {
       "rank": 6,
-      "title": "Ask HN: Best short but information dense books?",
-      "url": "https://news.ycombinator.com/item?id=51109767",
-      "score": 609,
-      "comments": 410,
-      "author": "ex-aws-dude"
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "score": 1178,
+      "comments": 544,
+      "author": "frabjoused"
     },
     {
       "rank": 7,
-      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-      "score": 589,
-      "comments": 242,
-      "author": "fireflysentinel"
+      "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+      "url": "https://github.com/sunmodza/picgrep",
+      "score": 53,
+      "comments": 9,
+      "author": "sunmodza"
     },
     {
       "rank": 8,
-      "title": "Europe's Electricity, Live",
-      "url": "https://380kv.eu/",
-      "score": 765,
-      "comments": 343,
-      "author": "plurby"
+      "title": "WhatsApp's metadata collection undermines end-to-end encryption",
+      "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+      "score": 271,
+      "comments": 101,
+      "author": "rzk"
     },
     {
       "rank": 9,
-      "title": "Happy 17th Birthday to Krebsonsecurity.com",
-      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-      "score": 293,
-      "comments": 24,
-      "author": "notfried"
+      "title": "Computer, Please",
+      "url": "https://computerplease.dev/",
+      "score": 241,
+      "comments": 73,
+      "author": "handfuloflight"
     },
     {
       "rank": 10,
-      "title": "Ttf.wtf – Lying with Ligatures",
-      "url": "https://ttf.wtf/",
-      "score": 21,
-      "comments": 9,
-      "author": "beepp"
+      "title": "Dark Magic with Matrix",
+      "url": "https://www.nijho.lt/post/dark-magic-with-matrix/",
+      "score": 11,
+      "comments": 1,
+      "author": "Munksgaard"
     },
     {
       "rank": 11,
-      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
-      "score": 324,
-      "comments": 46,
-      "author": "giuliomagnifico"
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "score": 602,
+      "comments": 175,
+      "author": "idempotent_"
     },
     {
       "rank": 12,
-      "title": "The next wave of software innovation will come from removing layers",
-      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
-      "score": 297,
-      "comments": 176,
-      "author": "theanonymousone"
+      "title": "I just stole $960 from the lemmy.1095. me spambots",
+      "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+      "score": 15,
+      "comments": 1,
+      "author": "jeena"
     },
     {
       "rank": 13,
-      "title": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
-      "url": "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to",
-      "score": 188,
-      "comments": 170,
-      "author": "882542F3884314B"
+      "title": "Why I love Julia",
+      "url": "https://blog.ofdisorder.de/blogs/006.html",
+      "score": 197,
+      "comments": 91,
+      "author": "ndr"
     },
     {
       "rank": 14,
-      "title": "Unauthorized exfiltration from a testing environment",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "score": 1681,
-      "comments": 849,
-      "author": "acossta"
+      "title": "Down the USB-C rabbit hole",
+      "url": "https://chuck.is/usb-c/",
+      "score": 449,
+      "comments": 262,
+      "author": "speckx"
     },
     {
       "rank": 15,
-      "title": "Beating Super Mario Bros. In Under 1 Minute",
-      "url": "https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/",
-      "score": 52,
-      "comments": 20,
-      "author": "33a"
+      "title": "California outlaws free AI tools that won't tag your pictures",
+      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+      "score": 112,
+      "comments": 33,
+      "author": "Brajeshwar"
     },
     {
       "rank": 16,
-      "title": "A £6 radar motion sensor that detects people through a closed door",
-      "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
-      "score": 163,
-      "comments": 35,
-      "author": "titusblair"
-    },
-    {
-      "rank": 17,
-      "title": "ARMing Java: digging into an obscure hardware JVM",
-      "url": "https://fractalfir.github.io/generated_html/jazelle.html",
-      "score": 19,
-      "comments": 2,
-      "author": "mands"
-    },
-    {
-      "rank": 18,
-      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-      "score": 253,
-      "comments": 41,
-      "author": "agusnicco"
-    },
-    {
-      "rank": 19,
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "url": "https://github.com/simeronAI/marlin",
-      "score": 542,
-      "comments": 135,
-      "author": "CostasSarantino"
-    },
-    {
-      "rank": 20,
-      "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
-      "url": "https://john-leitch.github.io/win31.html",
-      "score": 200,
-      "comments": 93,
-      "author": "JohnLeitch"
-    },
-    {
-      "rank": 21,
-      "title": "We have forgotten that privacy is a means, not a goal [video]",
-      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
-      "score": 229,
-      "comments": 121,
-      "author": "layer8"
-    },
-    {
-      "rank": 22,
-      "title": "String operations are evil",
-      "url": "https://boppreh.com/strings",
-      "score": 196,
-      "comments": 95,
-      "author": "BoppreH"
-    },
-    {
-      "rank": 23,
-      "title": "Si4825-A10 Broadcast Mechanical Tuning Am/FM/SW Radio Receiver [pdf]",
-      "url": "https://www.skyworksinc.com/-/media/Skyworks/SL/documents/public/data-sheets/Si4825-A10.pdf",
-      "score": 19,
-      "comments": 7,
-      "author": "rustoo"
-    },
-    {
-      "rank": 24,
-      "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
-      "url": "https://pentester.ca/blog/troomi",
-      "score": 215,
-      "comments": 72,
-      "author": "usdogu"
-    },
-    {
-      "rank": 25,
-      "title": "The Usefulness of Useless Knowledge",
-      "url": "https://www.ias.edu/ideas/usefulness-useless-knowledge",
-      "score": 49,
-      "comments": 7,
-      "author": "ferryth"
-    },
-    {
-      "rank": 26,
-      "title": "Why is everyone making the same game?",
-      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
-      "score": 593,
-      "comments": 401,
-      "author": "chungusman"
-    },
-    {
-      "rank": 27,
-      "title": "Small, quirky, needy: building language models from scratch [video]",
-      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-      "score": 273,
-      "comments": 35,
-      "author": "freelaptops"
-    },
-    {
-      "rank": 28,
-      "title": "Surging electricity investment is transforming life in the global south",
-      "url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
-      "score": 77,
-      "comments": 100,
+      "title": "Cosmic Triangles Open a Window to the Origin of Time (2019)",
+      "url": "https://www.quantamagazine.org/the-origin-of-time-bootstrapped-from-fundamental-symmetries-20191029/",
+      "score": 15,
+      "comments": 4,
       "author": "andsoitis"
     },
     {
+      "rank": 17,
+      "title": "ARTEX attacks and how to stop them",
+      "url": "https://stopartex.com/ttps",
+      "score": 26,
+      "comments": 27,
+      "author": "charlieekelly"
+    },
+    {
+      "rank": 18,
+      "title": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering",
+      "url": "https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering",
+      "score": 110,
+      "comments": 44,
+      "author": "surprisetalk"
+    },
+    {
+      "rank": 19,
+      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+      "score": 180,
+      "comments": 54,
+      "author": "nickdrozd"
+    },
+    {
+      "rank": 20,
+      "title": "Vegetables are now half as nutritious than 60 years ago?",
+      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+      "score": 401,
+      "comments": 196,
+      "author": "Tomte"
+    },
+    {
+      "rank": 21,
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "score": 1048,
+      "comments": 225,
+      "author": "jonathanhuang"
+    },
+    {
+      "rank": 22,
+      "title": "ARMing Java: digging into an obscure hardware JVM",
+      "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+      "score": 200,
+      "comments": 66,
+      "author": "mands"
+    },
+    {
+      "rank": 23,
+      "title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
+      "url": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3",
+      "score": 120,
+      "comments": 19,
+      "author": "dverlaeckt80"
+    },
+    {
+      "rank": 24,
+      "title": "Oooops they did it again [video]",
+      "url": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
+      "score": 123,
+      "comments": 49,
+      "author": "ndmrs"
+    },
+    {
+      "rank": 25,
+      "title": "RSS is the modern web at a more sensible pace",
+      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "score": 430,
+      "comments": 176,
+      "author": "speckx"
+    },
+    {
+      "rank": 26,
+      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "url": "https://news.ycombinator.com/item?id=51090202",
+      "score": 1144,
+      "comments": 761,
+      "author": "amarlearning"
+    },
+    {
+      "rank": 27,
+      "title": "Decline of Beavers Might Be Responsible for the Link Between Uralic Languages",
+      "url": "https://www.iflscience.com/the-decline-of-beavers-might-be-responsible-for-the-curious-link-between-finnish-estonian-and-hungarian-85554",
+      "score": 5,
+      "comments": 0,
+      "author": "0xdada"
+    },
+    {
+      "rank": 28,
+      "title": "Local privilege escalation in touchpad driver old Asus laptops",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-137719",
+      "score": 13,
+      "comments": 3,
+      "author": "yread"
+    },
+    {
       "rank": 29,
-      "title": "An image diffusion model inside a font",
-      "url": "https://glyphs.maxbridgland.com/",
-      "score": 45,
-      "comments": 5,
-      "author": "mortenjorck"
+      "title": "The stubborn genius of Theodore Major",
+      "url": "https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master",
+      "score": 91,
+      "comments": 17,
+      "author": "worik"
     },
     {
       "rank": 30,
-      "title": "Wayeb'",
-      "url": "https://mossyskull.com/precolombians/wayeb/",
-      "score": 10,
-      "comments": 0,
-      "author": "tobadzistsini"
+      "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
+      "url": "https://news.ycombinator.com/item?id=51130664",
+      "score": 8,
+      "comments": 2,
+      "author": "jansan"
     }
   ]
 }

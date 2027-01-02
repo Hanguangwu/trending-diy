@@ -1,0 +1,496 @@
+{
+  "date": "2027-01-02",
+  "updatedAt": "2027-01-02T11:01:49.261Z",
+  "github": {
+    "updatedAt": "2027-01-02T11:01:47.403Z",
+    "repos": [
+      {
+        "rank": 1,
+        "author": "physicsdolphin",
+        "name": "nv-uefi-unlocker",
+        "fullName": "physicsdolphin/nv-uefi-unlocker",
+        "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+        "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 10 Series.",
+        "language": "Rust",
+        "languageColor": "#dea584",
+        "starsToday": 0,
+        "totalStars": 10301,
+        "forks": 684,
+        "builtBy": [
+          {
+            "username": "physicsdolphin",
+            "avatar": "https://avatars.githubusercontent.com/u/93106514?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "Catnip202X",
+            "avatar": "https://avatars.githubusercontent.com/u/35616917?s=40&40&v=4"
+          },
+          {
+            "username": "steppergg",
+            "avatar": "https://avatars.githubusercontent.com/u/182636351?s=40&40&v=4"
+          },
+          {
+            "username": "Unbistrackted",
+            "avatar": "https://avatars.githubusercontent.com/u/112902220?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "author": "soxoj",
+        "name": "maigret",
+        "fullName": "soxoj/maigret",
+        "url": "https://github.com/soxoj/maigret",
+        "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "starsToday": 0,
+        "totalStars": 44057,
+        "forks": 3649,
+        "builtBy": [
+          {
+            "username": "soxoj",
+            "avatar": "https://avatars.githubusercontent.com/u/31013580?s=40&40&v=4"
+          },
+          {
+            "username": "kustermariocoding",
+            "avatar": "https://avatars.githubusercontent.com/u/99247491?s=40&40&v=4"
+          },
+          {
+            "username": "GeneralTony007",
+            "avatar": "https://avatars.githubusercontent.com/u/144252170?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "author": "NVIDIA",
+        "name": "SkillEvaluator",
+        "fullName": "NVIDIA/SkillEvaluator",
+        "url": "https://github.com/NVIDIA/SkillEvaluator",
+        "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "starsToday": 0,
+        "totalStars": 6160,
+        "forks": 535,
+        "builtBy": [
+          {
+            "username": "rng1995",
+            "avatar": "https://avatars.githubusercontent.com/u/32655573?s=40&40&v=4"
+          },
+          {
+            "username": "chrisknvidia",
+            "avatar": "https://avatars.githubusercontent.com/u/256191862?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "YMuskrat",
+            "avatar": "https://avatars.githubusercontent.com/u/101849520?s=40&40&v=4"
+          },
+          {
+            "username": "Afloat16",
+            "avatar": "https://avatars.githubusercontent.com/u/132809511?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "author": "firecrawl",
+        "name": "firecrawl",
+        "fullName": "firecrawl/firecrawl",
+        "url": "https://github.com/firecrawl/firecrawl",
+        "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+        "language": "TypeScript",
+        "languageColor": "#3178c6",
+        "starsToday": 0,
+        "totalStars": 228802,
+        "forks": 11951,
+        "builtBy": [
+          {
+            "username": "mogery",
+            "avatar": "https://avatars.githubusercontent.com/u/66118807?s=40&40&v=4"
+          },
+          {
+            "username": "nickscamara",
+            "avatar": "https://avatars.githubusercontent.com/u/20311743?s=40&40&v=4"
+          },
+          {
+            "username": "rafaelsideguide",
+            "avatar": "https://avatars.githubusercontent.com/u/150964962?s=40&40&v=4"
+          },
+          {
+            "username": "abimaelmartell",
+            "avatar": "https://avatars.githubusercontent.com/u/1450169?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "author": "hatchet-dev",
+        "name": "hatchet",
+        "fullName": "hatchet-dev/hatchet",
+        "url": "https://github.com/hatchet-dev/hatchet",
+        "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+        "language": "Go",
+        "languageColor": "#00ADD8",
+        "starsToday": 0,
+        "totalStars": 9280,
+        "forks": 630,
+        "builtBy": [
+          {
+            "username": "abelanger5",
+            "avatar": "https://avatars.githubusercontent.com/u/25448214?s=40&40&v=4"
+          },
+          {
+            "username": "mrkaye97",
+            "avatar": "https://avatars.githubusercontent.com/u/44219491?s=40&40&v=4"
+          },
+          {
+            "username": "grutt",
+            "avatar": "https://avatars.githubusercontent.com/u/17765478?s=40&40&v=4"
+          },
+          {
+            "username": "mnafees",
+            "avatar": "https://avatars.githubusercontent.com/u/1763885?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "author": "mattpocock",
+        "name": "skills",
+        "fullName": "mattpocock/skills",
+        "url": "https://github.com/mattpocock/skills",
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "languageColor": "#89e051",
+        "starsToday": 0,
+        "totalStars": 365485,
+        "forks": 30893,
+        "builtBy": [
+          {
+            "username": "mattpocock",
+            "avatar": "https://avatars.githubusercontent.com/u/28293365?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "joelhooks",
+            "avatar": "https://avatars.githubusercontent.com/u/86834?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "author": "shinyobjectz",
+        "name": "raea",
+        "fullName": "shinyobjectz/raea",
+        "url": "https://github.com/shinyobjectz/raea",
+        "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+        "language": "TypeScript",
+        "languageColor": "#3178c6",
+        "starsToday": 0,
+        "totalStars": 10476,
+        "forks": 744,
+        "builtBy": [
+          {
+            "username": "shinyobjectz",
+            "avatar": "https://avatars.githubusercontent.com/u/198368214?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "Sarverott",
+            "avatar": "https://avatars.githubusercontent.com/u/29676193?s=40&40&v=4"
+          },
+          {
+            "username": "JimGHTB12",
+            "avatar": "https://avatars.githubusercontent.com/u/292991971?s=40&40&v=4"
+          },
+          {
+            "username": "SirSicard",
+            "avatar": "https://avatars.githubusercontent.com/u/69670970?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "author": "LadybirdBrowser",
+        "name": "ladybird",
+        "fullName": "LadybirdBrowser/ladybird",
+        "url": "https://github.com/LadybirdBrowser/ladybird",
+        "description": "Truly independent web browser",
+        "language": "Rust",
+        "languageColor": "#dea584",
+        "starsToday": 0,
+        "totalStars": 73764,
+        "forks": 3566,
+        "builtBy": [
+          {
+            "username": "awesomekling",
+            "avatar": "https://avatars.githubusercontent.com/u/5954907?s=40&40&v=4"
+          },
+          {
+            "username": "trflynn89",
+            "avatar": "https://avatars.githubusercontent.com/u/5600524?s=40&40&v=4"
+          },
+          {
+            "username": "kalenikaliaksandr",
+            "avatar": "https://avatars.githubusercontent.com/u/45686940?s=40&40&v=4"
+          },
+          {
+            "username": "shannonbooth",
+            "avatar": "https://avatars.githubusercontent.com/u/35911232?s=40&40&v=4"
+          },
+          {
+            "username": "AtkinsSJ",
+            "avatar": "https://avatars.githubusercontent.com/u/222642?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "author": "AlexsJones",
+        "name": "llmfit",
+        "fullName": "AlexsJones/llmfit",
+        "url": "https://github.com/AlexsJones/llmfit",
+        "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+        "language": "Rust",
+        "languageColor": "#dea584",
+        "starsToday": 0,
+        "totalStars": 42629,
+        "forks": 2819,
+        "builtBy": [
+          {
+            "username": "AlexsJones",
+            "avatar": "https://avatars.githubusercontent.com/u/1235925?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "three-foxes-in-a-trenchcoat",
+            "avatar": "https://avatars.githubusercontent.com/u/261414774?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "author": "anefzaoui",
+        "name": "misterdownloadmanager",
+        "fullName": "anefzaoui/misterdownloadmanager",
+        "url": "https://github.com/anefzaoui/misterdownloadmanager",
+        "description": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
+        "language": "Rust",
+        "languageColor": "#dea584",
+        "starsToday": 0,
+        "totalStars": 29195,
+        "forks": 2360,
+        "builtBy": [
+          {
+            "username": "anefzaoui",
+            "avatar": "https://avatars.githubusercontent.com/u/1832078?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          },
+          {
+            "username": "La2o",
+            "avatar": "https://avatars.githubusercontent.com/u/25359942?s=40&40&v=4"
+          },
+          {
+            "username": "zahef",
+            "avatar": "https://avatars.githubusercontent.com/u/23631005?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 11,
+        "author": "storytold",
+        "name": "craft-anything",
+        "fullName": "storytold/craft-anything",
+        "url": "https://github.com/storytold/craft-anything",
+        "description": "Craft Anything: understand how any software works, and craft your own.",
+        "language": "Rust",
+        "languageColor": "#dea584",
+        "starsToday": 0,
+        "totalStars": 58783,
+        "forks": 11366,
+        "builtBy": [
+          {
+            "username": "bflatastic",
+            "avatar": "https://avatars.githubusercontent.com/u/46063141?s=40&40&v=4"
+          },
+          {
+            "username": "Plastic-time",
+            "avatar": "https://avatars.githubusercontent.com/u/247457381?s=40&40&v=4"
+          },
+          {
+            "username": "Afloat16",
+            "avatar": "https://avatars.githubusercontent.com/u/132809511?s=40&40&v=4"
+          },
+          {
+            "username": "FredApps",
+            "avatar": "https://avatars.githubusercontent.com/u/153173854?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 12,
+        "author": "stanfordnlp",
+        "name": "dspy",
+        "fullName": "stanfordnlp/dspy",
+        "url": "https://github.com/stanfordnlp/dspy",
+        "description": "DSPy: The framework for programming—not prompting—language models",
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "starsToday": 0,
+        "totalStars": 40205,
+        "forks": 3730,
+        "builtBy": [
+          {
+            "username": "okhat",
+            "avatar": "https://avatars.githubusercontent.com/u/963532?s=40&40&v=4"
+          },
+          {
+            "username": "isaacbmiller",
+            "avatar": "https://avatars.githubusercontent.com/u/17116851?s=40&40&v=4"
+          },
+          {
+            "username": "arnavsinghvi11",
+            "avatar": "https://avatars.githubusercontent.com/u/54859892?s=40&40&v=4"
+          },
+          {
+            "username": "ampagent",
+            "avatar": "https://avatars.githubusercontent.com/u/289058786?s=40&40&v=4"
+          },
+          {
+            "username": "krypticmouse",
+            "avatar": "https://avatars.githubusercontent.com/u/43719685?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 13,
+        "author": "monicahq",
+        "name": "monica",
+        "fullName": "monicahq/monica",
+        "url": "https://github.com/monicahq/monica",
+        "description": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.",
+        "language": "PHP",
+        "languageColor": "#4F5D95",
+        "starsToday": 0,
+        "totalStars": 26577,
+        "forks": 2726,
+        "builtBy": [
+          {
+            "username": "djaiss",
+            "avatar": "https://avatars.githubusercontent.com/u/61099?s=40&40&v=4"
+          },
+          {
+            "username": "asbiin",
+            "avatar": "https://avatars.githubusercontent.com/u/25419741?s=40&40&v=4"
+          },
+          {
+            "username": "sylvainmetayer",
+            "avatar": "https://avatars.githubusercontent.com/u/8873695?s=40&40&v=4"
+          },
+          {
+            "username": "vinnyvinnyvinny",
+            "avatar": "https://avatars.githubusercontent.com/u/30158500?s=40&40&v=4"
+          },
+          {
+            "username": "claude",
+            "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 14,
+        "author": "t8y2",
+        "name": "motty",
+        "fullName": "t8y2/motty",
+        "url": "https://github.com/t8y2/motty",
+        "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+        "language": "Go",
+        "languageColor": "#00ADD8",
+        "starsToday": 0,
+        "totalStars": 7194,
+        "forks": 648,
+        "builtBy": [
+          {
+            "username": "t8y2",
+            "avatar": "https://avatars.githubusercontent.com/u/77960507?s=40&40&v=4"
+          },
+          {
+            "username": "DeanCen",
+            "avatar": "https://avatars.githubusercontent.com/u/241120292?s=40&40&v=4"
+          },
+          {
+            "username": "Ezreal-byte",
+            "avatar": "https://avatars.githubusercontent.com/u/71426102?s=40&40&v=4"
+          },
+          {
+            "username": "docooler",
+            "avatar": "https://avatars.githubusercontent.com/u/3860625?s=40&40&v=4"
+          },
+          {
+            "username": "ken0912",
+            "avatar": "https://avatars.githubusercontent.com/u/37362567?s=40&40&v=4"
+          }
+        ]
+      },
+      {
+        "rank": 15,
+        "author": "unslothai",
+        "name": "unsloth",
+        "fullName": "unslothai/unsloth",
+        "url": "https://github.com/unslothai/unsloth",
+        "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "starsToday": 0,
+        "totalStars": 86761,
+        "forks": 8144,
+        "builtBy": [
+          {
+            "username": "danielhanchen",
+            "avatar": "https://avatars.githubusercontent.com/u/23090290?s=40&40&v=4"
+          },
+          {
+            "username": "shimmyshimmer",
+            "avatar": "https://avatars.githubusercontent.com/u/107991372?s=40&40&v=4"
+          },
+          {
+            "username": "NilayYadav",
+            "avatar": "https://avatars.githubusercontent.com/u/118994073?s=40&40&v=4"
+          },
+          {
+            "username": "oobabooga",
+            "avatar": "https://avatars.githubusercontent.com/u/112222186?s=40&40&v=4"
+          }
+        ]
+      }
+    ]
+  },
+  "productHunt": null,
+  "hackerNews": null
+}

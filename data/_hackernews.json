@@ -1,245 +1,245 @@
 {
-  "updatedAt": "2027-01-01T12:04:24.265Z",
+  "updatedAt": "2027-01-02T11:01:49.254Z",
   "stories": [
     {
       "rank": 1,
-      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-      "url": "https://github.com/openai/codex/issues/71902",
-      "score": 466,
-      "comments": 117,
-      "author": "aiunpacks"
+      "title": "Stewart Brand has died",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "score": 552,
+      "comments": 98,
+      "author": "loganfrederick"
     },
     {
       "rank": 2,
-      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
-      "url": "https://thelastshelf.org/",
-      "score": 636,
-      "comments": 127,
-      "author": "rzk"
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "score": 264,
+      "comments": 113,
+      "author": "ai_critic"
     },
     {
       "rank": 3,
-      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
-      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
-      "score": 230,
-      "comments": 68,
-      "author": "Jimmc414"
+      "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+      "url": "https://font.subf.dev/?v=8",
+      "score": 75,
+      "comments": 26,
+      "author": "gpessia"
     },
     {
       "rank": 4,
-      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
-      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
-      "score": 90,
-      "comments": 27,
-      "author": "felineflock"
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "score": 572,
+      "comments": 502,
+      "author": "newswangerd"
     },
     {
       "rank": 5,
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "url": "https://river.ai/river-1-base",
-      "score": 894,
-      "comments": 222,
-      "author": "jasondavies"
+      "title": "StarCraft Ghost Full Game Restored (Mostly)",
+      "url": "https://ghost.hack.build",
+      "score": 186,
+      "comments": 61,
+      "author": "virgilvox"
     },
     {
       "rank": 6,
-      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
-      "url": "https://news.ycombinator.com/item?id=51139671",
-      "score": 680,
-      "comments": 496,
-      "author": "matt3210"
+      "title": "3D printing: How we print our own server parts",
+      "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
+      "score": 143,
+      "comments": 70,
+      "author": "_____k"
     },
     {
       "rank": 7,
-      "title": "Another jaguar spotted in Arizona, raising hope for species in US",
-      "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
-      "score": 89,
-      "comments": 27,
-      "author": "1659447091"
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "score": 278,
+      "comments": 137,
+      "author": "simonw"
     },
     {
       "rank": 8,
-      "title": "Squid reveal a different evolutionary route to complex nervous systems",
-      "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
-      "score": 123,
-      "comments": 17,
-      "author": "momentmaker"
+      "title": "How many hours does it take to make a friend?",
+      "url": "https://journals.sagepub.com/doi/epub/10.1177/0265407518761225",
+      "score": 63,
+      "comments": 27,
+      "author": "AFF87"
     },
     {
       "rank": 9,
-      "title": "Bliss lies on the other side of boredom",
-      "url": "https://www.henrikkarlsson.xyz/p/boredom",
-      "score": 156,
-      "comments": 24,
-      "author": "saikatsg"
+      "title": "TRELLIS.3",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "score": 807,
+      "comments": 253,
+      "author": "lasajar"
     },
     {
       "rank": 10,
-      "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
-      "url": "https://github.com/ianchitdas/Cadence",
-      "score": 7,
-      "comments": 0,
-      "author": "anchit555"
+      "title": "My 250-kilowatt home radar system",
+      "url": "https://beala.substack.com/p/my-250-kilowatt-home-radar-system",
+      "score": 61,
+      "comments": 5,
+      "author": "beala"
     },
     {
       "rank": 11,
-      "title": "Optimus Gen 3 plays soccer [video]",
-      "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
-      "score": 166,
-      "comments": 184,
-      "author": "holler"
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "url": "https://ooopsie.dev/",
+      "score": 246,
+      "comments": 104,
+      "author": "mattgodbolt"
     },
     {
       "rank": 12,
-      "title": "Espix: A small Unix-like operating system for the ESP32",
-      "url": "https://github.com/RoanBrand/espix",
-      "score": 92,
-      "comments": 17,
-      "author": "sohkamyung"
+      "title": "Vim flaw allows Linux, macOS command execution when opening files",
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "score": 272,
+      "comments": 75,
+      "author": "wondersky"
     },
     {
       "rank": 13,
-      "title": "\"Read Kierkegaard. And Flush.\"",
-      "url": "https://oldster.substack.com/p/read-kierkegaard-and-flush",
-      "score": 44,
-      "comments": 9,
-      "author": "NaOH"
+      "title": "What if the bottleneck is software demand, not supply?",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "score": 617,
+      "comments": 536,
+      "author": "lokicik"
     },
     {
       "rank": 14,
-      "title": "Open Problems in History",
-      "url": "https://historyproblems.com/about",
-      "score": 180,
-      "comments": 51,
-      "author": "whythismatters"
+      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "score": 230,
+      "comments": 74,
+      "author": "ChrisArchitect"
     },
     {
       "rank": 15,
-      "title": "Keeping SSH keys off my laptop",
-      "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
-      "score": 141,
-      "comments": 51,
-      "author": "taubek"
+      "title": "Turn your Mermaid architecture into claymotion",
+      "url": "https://suvirbhargav.github.io/claymaid/",
+      "score": 143,
+      "comments": 14,
+      "author": "suvirb"
     },
     {
       "rank": 16,
-      "title": "Beating Posits at Their Own Game: Takum Arithmetic",
-      "url": "https://arxiv.org/abs/2404.18603",
-      "score": 7,
-      "comments": 0,
-      "author": "g0xA52A2A"
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "score": 240,
+      "comments": 46,
+      "author": "freelaptops"
     },
     {
       "rank": 17,
-      "title": "Grok 5",
-      "url": "https://spacexsi.com/news/grok-5",
-      "score": 1039,
-      "comments": 721,
-      "author": "jdoliner"
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "score": 1116,
+      "comments": 269,
+      "author": "jasondavies"
     },
     {
       "rank": 18,
-      "title": "The Joy of Kintsugi",
-      "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
-      "score": 82,
-      "comments": 21,
-      "author": "Curiositry"
+      "title": "Ask HN: What hidden gems did you ship in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51144935",
+      "score": 194,
+      "comments": 418,
+      "author": "philbo"
     },
     {
       "rank": 19,
-      "title": "Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser",
-      "url": "https://omalled.com/projects/apps/uncraq/",
-      "score": 24,
-      "comments": 2,
-      "author": "omalled"
+      "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+      "url": "https://spacexsi.com/legal/terms-of-service",
+      "score": 157,
+      "comments": 26,
+      "author": "cwal37"
     },
     {
       "rank": 20,
-      "title": "Humans will walk on the Moon again before HS2 is finished",
-      "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
-      "score": 115,
-      "comments": 155,
-      "author": "speckx"
+      "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+      "url": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
+      "score": 51,
+      "comments": 25,
+      "author": "Jimmc414"
     },
     {
       "rank": 21,
-      "title": "TinyGo on a Macintosh Plus",
-      "url": "https://dave.cheney.net/tinygo-m68k/",
-      "score": 47,
-      "comments": 7,
-      "author": "davecheney"
+      "title": "Fonts Can Do What?",
+      "url": "https://techiavellian.com/fonts-can-do-what",
+      "score": 3,
+      "comments": 0,
+      "author": "Bluestein"
     },
     {
       "rank": 22,
-      "title": "Ask HN: Good alternatives to Claude?",
-      "url": "https://news.ycombinator.com/item?id=51139409",
-      "score": 396,
-      "comments": 250,
-      "author": "Michelangelo11"
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "score": 398,
+      "comments": 232,
+      "author": "tjansen"
     },
     {
       "rank": 23,
-      "title": "When Dennis Hopper learned his father faked his death to spy in WWII",
-      "url": "https://faroutmagazine.co.uk/day-dennis-hopper-found-out-his-father-faked-his-death/",
-      "score": 59,
-      "comments": 4,
-      "author": "thunderbong"
+      "title": "Ask HN: Print magazines worth supporting?",
+      "url": "https://news.ycombinator.com/item?id=51149801",
+      "score": 141,
+      "comments": 188,
+      "author": "hentrep"
     },
     {
       "rank": 24,
-      "title": "1950s television – 6 channels, live streaming",
-      "url": "https://1950stelevision.com/",
-      "score": 49,
-      "comments": 16,
-      "author": "ggm"
+      "title": "Is there anything left in the dream of cold fusion?",
+      "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+      "score": 105,
+      "comments": 152,
+      "author": "bcaulfield"
     },
     {
       "rank": 25,
-      "title": "Home Assistant, beyond the light switch",
-      "url": "https://dr-knz.net/ha/",
-      "score": 180,
-      "comments": 97,
-      "author": "knz42"
+      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "url": "https://www.petervijeh.com/projects/iran-strike",
+      "score": 317,
+      "comments": 174,
+      "author": "p-s-v"
     },
     {
       "rank": 26,
-      "title": "A new generation of futexes",
-      "url": "https://lwn.net/Articles/1102988/",
-      "score": 64,
-      "comments": 7,
-      "author": "Georgelemental"
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "url": "https://news.ycombinator.com/item?id=51150413",
+      "score": 399,
+      "comments": 104,
+      "author": "smsm42"
     },
     {
       "rank": 27,
-      "title": "Nice Plaintext Formats",
-      "url": "https://aartaka.me/plaintext-formats.html",
-      "score": 143,
-      "comments": 74,
-      "author": "zdw"
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "score": 311,
+      "comments": 111,
+      "author": "ModelForge"
     },
     {
       "rank": 28,
-      "title": "First year of Paseo, and what's next",
-      "url": "https://paseo.sh/blog/first-year-of-paseo",
-      "score": 40,
-      "comments": 29,
-      "author": "boudra"
+      "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+      "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
+      "score": 97,
+      "comments": 14,
+      "author": "titusblair"
     },
     {
       "rank": 29,
-      "title": "The $25B Eigenvector (2006) [pdf]",
-      "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
-      "score": 98,
-      "comments": 33,
-      "author": "jxmorris12"
+      "title": "Outperforming Rust's HashMap with 300 Lines of C",
+      "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+      "score": 80,
+      "comments": 41,
+      "author": "fredric-cover"
     },
     {
       "rank": 30,
-      "title": "Claude Sift Beacon Evidence",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "score": 914,
-      "comments": 613,
-      "author": "saaaaaam"
+      "title": "OpenAudible has been discontinued",
+      "url": "https://openaudible.org/",
+      "score": 85,
+      "comments": 36,
+      "author": "lousando"
     }
   ]
 }
